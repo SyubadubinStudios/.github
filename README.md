@@ -26,19 +26,55 @@ Semua game kami dibuat dengan **.NET 10 (C#)** dan bisa dimainkan di **Windows, 
 
 | Game | Genre | Rilis terbaru |
 |---|---|---|
+| 👑 [Nusantara Heroes: Rise of the Archipelago](https://github.com/SyubadubinStudios/Nusantara.Heroes) | Strategi RPG giliran | [v1.0.0](https://github.com/SyubadubinStudios/Nusantara.Heroes/releases/latest) |
+| 🚢 [Nusantara: Tides of Jagat Raya](https://github.com/SyubadubinStudios/Nusantara-Tides-of-JagatRaya) | Strategi real-time (RTS) 2D | [v2.1.0](https://github.com/SyubadubinStudios/Nusantara-Tides-of-JagatRaya/releases/latest) |
 | 🔥 [Si Pitung: Legends of Batavia](https://github.com/SyubadubinStudios/SiPitung) | FPS arena bertema mitos Nusantara | [v1.3.2](https://github.com/SyubadubinStudios/SiPitung/releases/latest) |
-| 👾 [Game Machine](https://github.com/SyubadubinStudios/GameMachine) | Koleksi 105 game arcade | [v2.0.0](https://github.com/SyubadubinStudios/GameMachine/releases/latest) |
-| 🗿 [Nusantara Colossi](https://github.com/SyubadubinStudios/Nusantara.Colossi) | Aksi-petualangan pemburu raksasa | [v0.3.1](https://github.com/SyubadubinStudios/Nusantara.Colossi/releases/latest) |
+| 👾 [Game Machine](https://github.com/SyubadubinStudios/GameMachine) | Koleksi 105 game arcade | [v2.1.0](https://github.com/SyubadubinStudios/GameMachine/releases/latest) |
+| 🗿 [Nusantara Colossi](https://github.com/SyubadubinStudios/Nusantara.Colossi) | Aksi-petualangan pemburu raksasa | [v0.4.0](https://github.com/SyubadubinStudios/Nusantara.Colossi/releases/latest) |
 | 🏹 [Battle of Nusantara](https://github.com/SyubadubinStudios/BattleNusantara) | Strategi RTS, MOBA, dan petualangan | [v0.14.0](https://github.com/SyubadubinStudios/BattleNusantara/releases/latest) |
 | 🌊 [Petualang Air](https://github.com/SyubadubinStudios/Petualang.Air) | Eksplorasi perairan Nusantara | [v1.2.0](https://github.com/SyubadubinStudios/Petualang.Air/releases/latest) |
-| 🚗 [Barudak Bogor](https://github.com/SyubadubinStudios/Barudak.Bogor) | Open world di Kota Bogor | [v0.4.0](https://github.com/SyubadubinStudios/Barudak.Bogor/releases/latest) |
+| 🚗 [Barudak Bogor](https://github.com/SyubadubinStudios/Barudak.Bogor) | Open world di Kota Bogor | [v0.5.1](https://github.com/SyubadubinStudios/Barudak.Bogor/releases/latest) |
 | 🥊 [Djancoeg Tournament](https://github.com/SyubadubinStudios/DjancoegTournament) | Arena tembak-tembakan multiplayer | [v2.3.0](https://github.com/SyubadubinStudios/DjancoegTournament/releases/latest) |
 | 🍳 [Happy Cooking](https://github.com/SyubadubinStudios/HappyCooking) | Petualangan memasak 3D untuk anak | [v1.0.0](https://github.com/SyubadubinStudios/HappyCooking/releases/latest) |
-| 🥋 [Tarkam Arena](https://github.com/SyubadubinStudios/TarkamArena) | Game pertarungan 3D | [v0.2.2](https://github.com/SyubadubinStudios/TarkamArena/releases/latest) |
+| 🥋 [Tarkam Arena](https://github.com/SyubadubinStudios/TarkamArena) | Game pertarungan 3D | [v0.2.3](https://github.com/SyubadubinStudios/TarkamArena/releases/latest) |
 | 🎣 [Nusantara Fishing Madness](https://github.com/SyubadubinStudios/NusantaraFishingMadness) | Petualangan memancing 3D | [v0.3.0-preview.3](https://github.com/SyubadubinStudios/NusantaraFishingMadness/releases) (preview) |
-| 🦸 [Si Jenggo](https://github.com/SyubadubinStudios/SiJenggo) | Beat 'em up 3D side-scrolling | [v0.1.1](https://github.com/SyubadubinStudios/SiJenggo/releases/latest) |
+| 🦸 [Si Jenggo](https://github.com/SyubadubinStudios/SiJenggo) | Beat 'em up 3D side-scrolling | [v0.1.2](https://github.com/SyubadubinStudios/SiJenggo/releases/latest) |
 | 🏡 [Our Happy Home](https://github.com/SyubadubinStudios/OurHappyHome) | Simulasi kehidupan keluarga | [v1.4.1](https://github.com/SyubadubinStudios/OurHappyHome/releases/latest) |
 | 🧟 [Bertahan!](https://github.com/SyubadubinStudios/bertahan) | Survival zombie third person | [v1.0.1](https://github.com/SyubadubinStudios/bertahan/releases/latest) |
+
+---
+
+## 👑 Nusantara Heroes: Rise of the Archipelago
+
+> *Saat kerajaan runtuh, pusaka kuno memanggil para pahlawan Nusantara.*
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Nusantara.Heroes/main/docs/screenshots/01_title_screen.png" alt="Nusantara Heroes: Rise of the Archipelago" width="640" />
+
+Game strategi RPG fantasi berbasis giliran yang merayakan kerajaan, cerita rakyat, arsitektur keraton, wayang kulit, dan musik gamelan Nusantara.
+
+- 🏯 7 kerajaan dengan 49 makhluk: Majapahit, Pajajaran, Bali Raya, Dayak Borneo, Sriwijaya, Bone & Sulawesi, dan Alam Gaib
+- 🦸 4 kelas pahlawan, dengan tokoh seperti Si Pitung, Gajah Mada, Prabu Siliwangi, Laksamana Malahayati, dan Mpu Tantular
+- ✨ 4 aliran ilmu dengan 16 mantra, dan 7 **Pusaka Langit** seperti Keris Mpu Gandring dan Kujang Prabu Siliwangi
+- ⚔️ Pertempuran taktis di papan heksagon, plus pertarungan bos raksasa seperti Batara Kala dan Antaboga
+- 🗺️ Peta kepulauan yang hidup, kota keraton, dan 4 bab ekspansi
+- 🇮🇩 Bisa berganti Bahasa Indonesia dan Inggris kapan saja
+
+---
+
+## 🚢 Nusantara: Tides of Jagat Raya
+
+> *Saat kerajaan, legenda, dan alam gaib Nusantara bertabrakan, hanya satu panji yang akan menyatukan kepulauan.*
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Nusantara-Tides-of-JagatRaya/main/docs/images/01-title-screen.png" alt="Nusantara: Tides of Jagat Raya" width="640" />
+
+Game strategi real-time (RTS) 2D tentang perang di kepulauan Nusantara, berakar pada mitologi Indonesia.
+
+- 🏗️ Bangun markas, kumpulkan 5 sumber daya (pangan, kayu, batu, emas, dan dupa sakti), lalu latih pasukan darat, laut, dan udara
+- 🏴 Faksi seperti Kerajaan Surya Nusantara, Kerajaan Laut Selatan milik Nyai Roro Kidul, Pasukan Leak & Rangda, dan Aliansi Hutan Nusantara
+- 🦸 Pahlawan dengan pohon keahlian dan pusaka legendaris seperti Keris Mpu Gandring dan Mandau Terbang
+- 🌋 Retakan dimensi yang memunculkan Garuda Purba, Naga Besukih, Buto Ijo, dan bos dunia Batara Kala
+- 🌙 Siang-malam dan angin muson yang mempercepat kapal
+- 📜 Kampanye 11 babak, 4 ekspansi, dan editor peta
 
 ---
 

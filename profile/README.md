@@ -26,19 +26,63 @@ All our games are built with **.NET 10 (C#)** and run on **Windows, Linux and ma
 
 | Game | Genre | Latest release |
 |---|---|---|
+| 👑 [Nusantara Heroes: Rise of the Archipelago](#-nusantara-heroes-rise-of-the-archipelago) | Turn-based strategy RPG | [v1.0.0](https://github.com/SyubadubinStudios/Nusantara.Heroes/releases/latest) |
+| 🚢 [Nusantara: Tides of Jagat Raya](#-nusantara-tides-of-jagat-raya) | 2D real-time strategy | [v2.1.0](https://github.com/SyubadubinStudios/Nusantara-Tides-of-JagatRaya/releases/latest) |
 | 🔥 [Si Pitung: Legends of Batavia](#-si-pitung-legends-of-batavia) | Indonesian mythpunk arena FPS | [v1.3.2](https://github.com/SyubadubinStudios/SiPitung/releases/latest) |
-| 👾 [Game Machine](#-game-machine) | 105-game arcade collection | [v2.0.0](https://github.com/SyubadubinStudios/GameMachine/releases/latest) |
-| 🗿 [Nusantara Colossi](#-nusantara-colossi) | Action-adventure boss hunter | [v0.3.1](https://github.com/SyubadubinStudios/Nusantara.Colossi/releases/latest) |
+| 👾 [Game Machine](#-game-machine) | 105-game arcade collection | [v2.1.0](https://github.com/SyubadubinStudios/GameMachine/releases/latest) |
+| 🗿 [Nusantara Colossi](#-nusantara-colossi) | Action-adventure boss hunter | [v0.4.0](https://github.com/SyubadubinStudios/Nusantara.Colossi/releases/latest) |
 | 🏹 [Battle of Nusantara](#-battle-of-nusantara) | RTS, MOBA and adventure strategy | [v0.14.0](https://github.com/SyubadubinStudios/BattleNusantara/releases/latest) |
 | 🌊 [Petualang Air](#-petualang-air) | Indonesian waterway exploration | [v1.2.0](https://github.com/SyubadubinStudios/Petualang.Air/releases/latest) |
-| 🚗 [Barudak Bogor](#-barudak-bogor) | Open-world game in Bogor City | [v0.4.0](https://github.com/SyubadubinStudios/Barudak.Bogor/releases/latest) |
+| 🚗 [Barudak Bogor](#-barudak-bogor) | Open-world game in Bogor City | [v0.5.1](https://github.com/SyubadubinStudios/Barudak.Bogor/releases/latest) |
 | 🥊 [Djancoeg Tournament](#-djancoeg-tournament) | Multiplayer arena shooter (FPS/TPS) | [v2.3.0](https://github.com/SyubadubinStudios/DjancoegTournament/releases/latest) |
 | 🍳 [Happy Cooking](#-happy-cooking) | 3D cooking adventure for kids | [v1.0.0](https://github.com/SyubadubinStudios/HappyCooking/releases/latest) |
-| 🥋 [Tarkam Arena](#-tarkam-arena) | 3D fighting game | [v0.2.2](https://github.com/SyubadubinStudios/TarkamArena/releases/latest) |
+| 🥋 [Tarkam Arena](#-tarkam-arena) | 3D fighting game | [v0.2.3](https://github.com/SyubadubinStudios/TarkamArena/releases/latest) |
 | 🎣 [Nusantara Fishing Madness](#-nusantara-fishing-madness) | 3D fishing adventure | [v0.3.0-preview.3](https://github.com/SyubadubinStudios/NusantaraFishingMadness/releases) (preview) |
-| 🦸 [Si Jenggo](#-si-jenggo--preman-berhati-malaikat) | 3D side-scrolling beat 'em up | [v0.1.1](https://github.com/SyubadubinStudios/SiJenggo/releases/latest) |
+| 🦸 [Si Jenggo](#-si-jenggo--preman-berhati-malaikat) | 3D side-scrolling beat 'em up | [v0.1.2](https://github.com/SyubadubinStudios/SiJenggo/releases/latest) |
 | 🏡 [Our Happy Home](#-our-happy-home) | Family life simulation | [v1.4.1](https://github.com/SyubadubinStudios/OurHappyHome/releases/latest) |
 | 🧟 [Bertahan!](#-bertahan) | Third-person zombie survival | [v1.0.1](https://github.com/SyubadubinStudios/bertahan/releases/latest) |
+
+---
+
+## 👑 Nusantara Heroes: Rise of the Archipelago
+
+***"When kingdoms fall, ancient heirlooms summon the heroes of Nusantara."***
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Nusantara.Heroes/main/docs/screenshots/01_title_screen.png" alt="Nusantara Heroes: Rise of the Archipelago" width="640" />
+
+A turn-based fantasy strategy RPG that celebrates Indonesian kingdoms, folklore, royal *keraton* architecture, *wayang kulit* and gamelan music.
+
+### Features
+
+- 🏯 7 kingdoms with 49 creatures: Majapahit, Pajajaran, Bali Raya, Dayak Borneo, Sriwijaya, Bone & Sulawesi, and Alam Gaib
+- 🦸 4 hero classes, with heroes such as Si Pitung, Gajah Mada, Prabu Siliwangi, Laksamana Malahayati and Mpu Tantular
+- ✨ 4 schools of magic with 16 spells, and 7 Sky Relics such as the Keris Mpu Gandring and the Kujang Prabu Siliwangi
+- ⚔️ Tactical hex battles, plus giant boss fights against Batara Kala and Antaboga
+- 🗺️ A living archipelago map, keraton towns and 4 expansion chapters
+- 🇮🇩 Switch between English and Bahasa Indonesia at any time
+
+👉 [Repository](https://github.com/SyubadubinStudios/Nusantara.Heroes) · [Download](https://github.com/SyubadubinStudios/Nusantara.Heroes/releases/latest)
+
+---
+
+## 🚢 Nusantara: Tides of Jagat Raya
+
+***"When kingdoms, legends, and the mystic realm of Nusantara collide, only one banner shall unite the archipelago."***
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Nusantara-Tides-of-JagatRaya/main/docs/images/01-title-screen.png" alt="Nusantara: Tides of Jagat Raya" width="640" />
+
+A 2D real-time strategy game about warfare across the Indonesian archipelago, grounded in Indonesian mythology.
+
+### Features
+
+- 🏗️ Build bases, gather 5 resources (food, timber, stone, gold and sacred incense), and train land, naval and air armies
+- 🏴 Factions such as Kerajaan Surya Nusantara, Nyai Roro Kidul's Southern Sea Kingdom, the Leak & Rangda forces and the Nusantara Forest Alliance
+- 🦸 Heroes with skill trees and legendary heirlooms such as the Keris Mpu Gandring and the Mandau Terbang
+- 🌋 Dimensional rifts that unleash Garuda Purba, Naga Besukih, Buto Ijo and the world boss Batara Kala
+- 🌙 Day and night, and monsoon winds that speed up your ships
+- 📜 An 11-act campaign, 4 expansions and a map editor
+
+👉 [Repository](https://github.com/SyubadubinStudios/Nusantara-Tides-of-JagatRaya) · [Download](https://github.com/SyubadubinStudios/Nusantara-Tides-of-JagatRaya/releases/latest)
 
 ---
 
