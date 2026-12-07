@@ -26,6 +26,7 @@ Semua game kami dibuat dengan **.NET 10 (C#)** dan bisa dimainkan di **Windows, 
 
 | Game | Genre | Rilis terbaru |
 |---|---|---|
+| 🌾 [Sim Ndeso](https://github.com/SyubadubinStudios/Sim.Ndeso) | Simulasi membangun desa | [v1.2.1](https://github.com/SyubadubinStudios/Sim.Ndeso/releases/latest) |
 | 👑 [Nusantara Heroes: Rise of the Archipelago](https://github.com/SyubadubinStudios/Nusantara.Heroes) | Strategi RPG giliran | [v1.0.0](https://github.com/SyubadubinStudios/Nusantara.Heroes/releases/latest) |
 | 🚢 [Nusantara: Tides of Jagat Raya](https://github.com/SyubadubinStudios/Nusantara-Tides-of-JagatRaya) | Strategi real-time (RTS) 2D | [v2.1.0](https://github.com/SyubadubinStudios/Nusantara-Tides-of-JagatRaya/releases/latest) |
 | 🔥 [Si Pitung: Legends of Batavia](https://github.com/SyubadubinStudios/SiPitung) | FPS arena bertema mitos Nusantara | [v1.3.2](https://github.com/SyubadubinStudios/SiPitung/releases/latest) |
@@ -41,6 +42,23 @@ Semua game kami dibuat dengan **.NET 10 (C#)** dan bisa dimainkan di **Windows, 
 | 🦸 [Si Jenggo](https://github.com/SyubadubinStudios/SiJenggo) | Beat 'em up 3D side-scrolling | [v0.1.2](https://github.com/SyubadubinStudios/SiJenggo/releases/latest) |
 | 🏡 [Our Happy Home](https://github.com/SyubadubinStudios/OurHappyHome) | Simulasi kehidupan keluarga | [v1.4.1](https://github.com/SyubadubinStudios/OurHappyHome/releases/latest) |
 | 🧟 [Bertahan!](https://github.com/SyubadubinStudios/bertahan) | Survival zombie third person | [v1.0.1](https://github.com/SyubadubinStudios/bertahan/releases/latest) |
+
+---
+
+## 🌾 Sim Ndeso
+
+> *Bangun kampung, hadapi takdir, kelola warga... dan jangan lupa, ada pocong di kuburan RW 04.*
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Sim.Ndeso/main/docs/images/01-title-screen.png" alt="Sim Ndeso" width="640" />
+
+Game simulasi membangun kampung Indonesia dengan tampilan isometrik 2D. Jadilah **Kepala Desa**, kelola ekonomi desa, urusan RT/RW, festival budaya, gosip warga, sampai pemilihan kepala desa.
+
+- 🏠 48 bangunan khas Nusantara: rumah, warung kopi, warteg, sawah, kolam lele, pos kamling, masjid, pasar malam, dan lainnya
+- 👨‍🌾 Warga bernama dengan 10 profesi, dari petani, guru, dan pedagang sampai hansip
+- 🏘️ Empat RW dengan kebutuhan masing-masing, dari jalan aspal sampai lampu jalan
+- 🌙 Kalender weton Jawa: saat **Malam Jumat Kliwon**, pocong, kuntilanak, genderuwo, dan tuyul lebih sering muncul. Usir mereka dengan lampu jalan, pos kamling, pengajian, dan **kentongan ronda**
+- 🎉 Karnaval 17 Agustus, wayang kulit, hajatan, dan kampanye **Pilkades**
+- 🇮🇩 Tersedia dalam Bahasa Indonesia dan Inggris
 
 ---
 

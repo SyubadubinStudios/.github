@@ -26,6 +26,7 @@ All our games are built with **.NET 10 (C#)** and run on **Windows, Linux and ma
 
 | Game | Genre | Latest release |
 |---|---|---|
+| 🌾 [Sim Ndeso](#-sim-ndeso) | Village-building simulation | [v1.2.1](https://github.com/SyubadubinStudios/Sim.Ndeso/releases/latest) |
 | 👑 [Nusantara Heroes: Rise of the Archipelago](#-nusantara-heroes-rise-of-the-archipelago) | Turn-based strategy RPG | [v1.0.0](https://github.com/SyubadubinStudios/Nusantara.Heroes/releases/latest) |
 | 🚢 [Nusantara: Tides of Jagat Raya](#-nusantara-tides-of-jagat-raya) | 2D real-time strategy | [v2.1.0](https://github.com/SyubadubinStudios/Nusantara-Tides-of-JagatRaya/releases/latest) |
 | 🔥 [Si Pitung: Legends of Batavia](#-si-pitung-legends-of-batavia) | Indonesian mythpunk arena FPS | [v1.3.2](https://github.com/SyubadubinStudios/SiPitung/releases/latest) |
@@ -41,6 +42,27 @@ All our games are built with **.NET 10 (C#)** and run on **Windows, Linux and ma
 | 🦸 [Si Jenggo](#-si-jenggo--preman-berhati-malaikat) | 3D side-scrolling beat 'em up | [v0.1.2](https://github.com/SyubadubinStudios/SiJenggo/releases/latest) |
 | 🏡 [Our Happy Home](#-our-happy-home) | Family life simulation | [v1.4.1](https://github.com/SyubadubinStudios/OurHappyHome/releases/latest) |
 | 🧟 [Bertahan!](#-bertahan) | Third-person zombie survival | [v1.0.1](https://github.com/SyubadubinStudios/bertahan/releases/latest) |
+
+---
+
+## 🌾 Sim Ndeso
+
+***"Build the kampung, face your fate, manage the villagers... and don't forget, there's a pocong in the RW 04 graveyard."***
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Sim.Ndeso/main/docs/images/01-title-screen.png" alt="Sim Ndeso" width="640" />
+
+A 2D isometric builder about creating and running an Indonesian *kampung*. As the **Kepala Desa** (village head), you balance the village economy, neighbourhood (RT/RW) politics, cultural festivals, village gossip and the village-head election.
+
+### Features
+
+- 🏠 48 Indonesian buildings: houses, coffee stalls, warteg eateries, rice fields, catfish ponds, guard posts, mosques, a night market and more
+- 👨‍🌾 Named villagers with 10 professions, from farmers, teachers and traders to village guards
+- 🏘️ Four neighbourhoods (RW), each with its own needs, from paved roads to street lights
+- 🌙 A Javanese weton calendar: on **Malam Jumat Kliwon**, pocong, kuntilanak, genderuwo and tuyul roam more often. Drive them off with street lights, guard posts, prayer gatherings and the **kentongan** alarm
+- 🎉 Independence Day carnivals, wayang kulit, village celebrations and the **Pilkades** election campaign
+- 🇮🇩 Playable in Bahasa Indonesia and English
+
+👉 [Repository](https://github.com/SyubadubinStudios/Sim.Ndeso) · [Download](https://github.com/SyubadubinStudios/Sim.Ndeso/releases/latest)
 
 ---
 
