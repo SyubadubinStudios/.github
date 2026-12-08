@@ -26,6 +26,7 @@ All our games are built with **.NET 10 (C#)** and run on **Windows, Linux and ma
 
 | Game | Genre | Latest release |
 |---|---|---|
+| 🪓 [Garuda Kapak: Legenda Nusantara](#-garuda-kapak-legenda-nusantara) | 2.5D beat 'em up | [v1.0.2](https://github.com/SyubadubinStudios/Garuda.Kapak/releases/latest) |
 | 🌾 [Sim Ndeso](#-sim-ndeso) | Village-building simulation | [v1.2.1](https://github.com/SyubadubinStudios/Sim.Ndeso/releases/latest) |
 | 👑 [Nusantara Heroes: Rise of the Archipelago](#-nusantara-heroes-rise-of-the-archipelago) | Turn-based strategy RPG | [v1.0.0](https://github.com/SyubadubinStudios/Nusantara.Heroes/releases/latest) |
 | 🚢 [Nusantara: Tides of Jagat Raya](#-nusantara-tides-of-jagat-raya) | 2D real-time strategy | [v2.1.0](https://github.com/SyubadubinStudios/Nusantara-Tides-of-JagatRaya/releases/latest) |
@@ -42,6 +43,28 @@ All our games are built with **.NET 10 (C#)** and run on **Windows, Linux and ma
 | 🦸 [Si Jenggo](#-si-jenggo--preman-berhati-malaikat) | 3D side-scrolling beat 'em up | [v0.1.2](https://github.com/SyubadubinStudios/SiJenggo/releases/latest) |
 | 🏡 [Our Happy Home](#-our-happy-home) | Family life simulation | [v1.4.1](https://github.com/SyubadubinStudios/OurHappyHome/releases/latest) |
 | 🧟 [Bertahan!](#-bertahan) | Third-person zombie survival | [v1.0.1](https://github.com/SyubadubinStudios/bertahan/releases/latest) |
+
+---
+
+## 🪓 Garuda Kapak: Legenda Nusantara
+
+***"When the legends of Nusantara awaken and darkness consumes the archipelago, five unlikely heroes become Indonesia's last hope."***
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Garuda.Kapak/main/docs/screenshots/ui_title.png" alt="Garuda Kapak: Legenda Nusantara" width="640" />
+
+A 2.5D arcade-style beat 'em up with a Nusantara theme.
+
+### Features
+
+- 🦸 5 heroes: Joni STM, Wiro Sableng, Gaban, Surti and Habib Sorban, each with signature *jurus* and a wayang shadow-theatre ultimate
+- 👊 Air combos, grabs and throws, parries, team combos and a style meter up to **SSS · GARUDA!**
+- 🐎 6 mounts: Kuda Sandelwood, Kerbau Raksasa, Komodo Tempur, Garuda Muda, Harimau Jawa Mistis and Naga Laut Selatan
+- 🗺️ 10 stages plus a secret stage, from the Jakarta slums and the night market to Borobudur and the Palace of Darkness
+- 🐉 20 enemy types and a 3-phase final boss, **Maharaja Kala Naga**
+- 🎮 6 modes, including Story, Survival, Boss Rush, Roguelike and 4-player co-op
+- 🇮🇩 Playable in English and Bahasa Indonesia
+
+👉 [Repository](https://github.com/SyubadubinStudios/Garuda.Kapak) · [Download](https://github.com/SyubadubinStudios/Garuda.Kapak/releases/latest)
 
 ---
 

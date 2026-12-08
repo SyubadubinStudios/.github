@@ -26,6 +26,7 @@ Semua game kami dibuat dengan **.NET 10 (C#)** dan bisa dimainkan di **Windows, 
 
 | Game | Genre | Rilis terbaru |
 |---|---|---|
+| 🪓 [Garuda Kapak: Legenda Nusantara](https://github.com/SyubadubinStudios/Garuda.Kapak) | Beat 'em up 2.5D | [v1.0.2](https://github.com/SyubadubinStudios/Garuda.Kapak/releases/latest) |
 | 🌾 [Sim Ndeso](https://github.com/SyubadubinStudios/Sim.Ndeso) | Simulasi membangun desa | [v1.2.1](https://github.com/SyubadubinStudios/Sim.Ndeso/releases/latest) |
 | 👑 [Nusantara Heroes: Rise of the Archipelago](https://github.com/SyubadubinStudios/Nusantara.Heroes) | Strategi RPG giliran | [v1.0.0](https://github.com/SyubadubinStudios/Nusantara.Heroes/releases/latest) |
 | 🚢 [Nusantara: Tides of Jagat Raya](https://github.com/SyubadubinStudios/Nusantara-Tides-of-JagatRaya) | Strategi real-time (RTS) 2D | [v2.1.0](https://github.com/SyubadubinStudios/Nusantara-Tides-of-JagatRaya/releases/latest) |
@@ -42,6 +43,24 @@ Semua game kami dibuat dengan **.NET 10 (C#)** dan bisa dimainkan di **Windows, 
 | 🦸 [Si Jenggo](https://github.com/SyubadubinStudios/SiJenggo) | Beat 'em up 3D side-scrolling | [v0.1.2](https://github.com/SyubadubinStudios/SiJenggo/releases/latest) |
 | 🏡 [Our Happy Home](https://github.com/SyubadubinStudios/OurHappyHome) | Simulasi kehidupan keluarga | [v1.4.1](https://github.com/SyubadubinStudios/OurHappyHome/releases/latest) |
 | 🧟 [Bertahan!](https://github.com/SyubadubinStudios/bertahan) | Survival zombie third person | [v1.0.1](https://github.com/SyubadubinStudios/bertahan/releases/latest) |
+
+---
+
+## 🪓 Garuda Kapak: Legenda Nusantara
+
+> *Ketika legenda Nusantara bangkit dan kegelapan menguasai negeri, lima pendekar tak terduga menjadi harapan terakhir Indonesia.*
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Garuda.Kapak/main/docs/screenshots/ui_title.png" alt="Garuda Kapak: Legenda Nusantara" width="640" />
+
+Beat 'em up 2.5D bergaya arcade klasik dengan tema Nusantara.
+
+- 🦸 5 pahlawan: Joni STM, Wiro Sableng, Gaban, Surti, dan Habib Sorban, masing-masing dengan jurus khas dan ultimate bergaya wayang kulit
+- 👊 Kombo udara, bantingan, parry, kombo tim, dan meteran gaya sampai **SSS · GARUDA!**
+- 🐎 6 tunggangan: Kuda Sandelwood, Kerbau Raksasa, Komodo Tempur, Garuda Muda, Harimau Jawa Mistis, dan Naga Laut Selatan
+- 🗺️ 10 tahap plus tahap rahasia, dari Kampung Kumuh Jakarta dan Pasar Malam sampai Borobudur dan Istana Kegelapan
+- 🐉 20 jenis musuh dan bos terakhir 3 fase, **Maharaja Kala Naga**
+- 🎮 6 mode, termasuk Story, Survival, Boss Rush, Roguelike, dan co-op 4 pemain
+- 🇮🇩 Tersedia dalam Bahasa Indonesia dan Inggris
 
 ---
 
