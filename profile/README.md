@@ -26,6 +26,7 @@ All our games are built with **.NET 10 (C#)** and run on **Windows, Linux and ma
 
 | Game | Genre | Latest release |
 |---|---|---|
+| 🦖 [Rampage Nusantara](#-rampage-nusantara) | 2D city-smashing arcade | [v1.0.0](https://github.com/SyubadubinStudios/Rampage.Nusantara/releases/latest) |
 | 🪓 [Garuda Kapak: Legenda Nusantara](#-garuda-kapak-legenda-nusantara) | 2.5D beat 'em up | [v1.0.2](https://github.com/SyubadubinStudios/Garuda.Kapak/releases/latest) |
 | 🌾 [Sim Ndeso](#-sim-ndeso) | Village-building simulation | [v1.2.1](https://github.com/SyubadubinStudios/Sim.Ndeso/releases/latest) |
 | 👑 [Nusantara Heroes: Rise of the Archipelago](#-nusantara-heroes-rise-of-the-archipelago) | Turn-based strategy RPG | [v1.0.0](https://github.com/SyubadubinStudios/Nusantara.Heroes/releases/latest) |
@@ -42,7 +43,28 @@ All our games are built with **.NET 10 (C#)** and run on **Windows, Linux and ma
 | 🎣 [Nusantara Fishing Madness](#-nusantara-fishing-madness) | 3D fishing adventure | [v0.3.0-preview.3](https://github.com/SyubadubinStudios/NusantaraFishingMadness/releases) (preview) |
 | 🦸 [Si Jenggo](#-si-jenggo--preman-berhati-malaikat) | 3D side-scrolling beat 'em up | [v0.1.2](https://github.com/SyubadubinStudios/SiJenggo/releases/latest) |
 | 🏡 [Our Happy Home](#-our-happy-home) | Family life simulation | [v1.4.1](https://github.com/SyubadubinStudios/OurHappyHome/releases/latest) |
-| 🧟 [Bertahan!](#-bertahan) | Third-person zombie survival | [v1.0.1](https://github.com/SyubadubinStudios/bertahan/releases/latest) |
+| 🧟 [Bertahan!](#-bertahan) | Third-person zombie survival | [v1.1.0](https://github.com/SyubadubinStudios/bertahan/releases/latest) |
+
+---
+
+## 🦖 Rampage Nusantara
+
+***"When the mythic monsters of Nusantara rampage, no skyscraper stands safe."***
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Rampage.Nusantara/main/docs/marketing/01_launch_banner_16x9.png" alt="Rampage Nusantara" width="640" />
+
+A 2D arcade game about giant monsters smashing their way through Indonesia's biggest cities.
+
+### Features
+
+- 👹 4 giants: Begu Ganjang, Gaban, Genderuwo and a Komodo dragon, each with an ultimate move
+- 🏙️ 6 cities: Jakarta, IKN Nusantara, Yogyakarta, Surabaya, Bandung and Bali, with landmarks like Monas, Prambanan, Gedung Sate, the Suramadu Bridge and GWK
+- 🛺 Living streets with bakso sellers, ride-hailing drivers and student protesters, plus angkot, bajaj and TransJakarta buses to throw
+- 🚁 A military response that escalates from Siaga 1 to 5, ending with the **Mech Garuda-X** boss in Bali
+- 🎮 4 modes, including a campaign, survival and 1–4 player co-op
+- 🎶 Modern gamelan and Batak gondang music
+
+👉 [Repository](https://github.com/SyubadubinStudios/Rampage.Nusantara) · [Download](https://github.com/SyubadubinStudios/Rampage.Nusantara/releases/latest)
 
 ---
 
@@ -406,6 +428,7 @@ A third-person 3D survival game against zombies in an Indonesian village. Pick a
 - 👹 8 folklore bosses, including Genderuwo, Kuntilanak and the Zombie Dukun
 - 🧟 13 zombie types and 6 special enemies
 - 🐔 A lively village full of residents and animals
+- 📱 Also on Android
 
 👉 [Repository](https://github.com/SyubadubinStudios/bertahan) · [Download](https://github.com/SyubadubinStudios/bertahan/releases/latest)
 

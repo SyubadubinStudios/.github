@@ -26,6 +26,7 @@ Semua game kami dibuat dengan **.NET 10 (C#)** dan bisa dimainkan di **Windows, 
 
 | Game | Genre | Rilis terbaru |
 |---|---|---|
+| 🦖 [Rampage Nusantara](https://github.com/SyubadubinStudios/Rampage.Nusantara) | Arcade penghancur kota 2D | [v1.0.0](https://github.com/SyubadubinStudios/Rampage.Nusantara/releases/latest) |
 | 🪓 [Garuda Kapak: Legenda Nusantara](https://github.com/SyubadubinStudios/Garuda.Kapak) | Beat 'em up 2.5D | [v1.0.2](https://github.com/SyubadubinStudios/Garuda.Kapak/releases/latest) |
 | 🌾 [Sim Ndeso](https://github.com/SyubadubinStudios/Sim.Ndeso) | Simulasi membangun desa | [v1.2.1](https://github.com/SyubadubinStudios/Sim.Ndeso/releases/latest) |
 | 👑 [Nusantara Heroes: Rise of the Archipelago](https://github.com/SyubadubinStudios/Nusantara.Heroes) | Strategi RPG giliran | [v1.0.0](https://github.com/SyubadubinStudios/Nusantara.Heroes/releases/latest) |
@@ -42,7 +43,24 @@ Semua game kami dibuat dengan **.NET 10 (C#)** dan bisa dimainkan di **Windows, 
 | 🎣 [Nusantara Fishing Madness](https://github.com/SyubadubinStudios/NusantaraFishingMadness) | Petualangan memancing 3D | [v0.3.0-preview.3](https://github.com/SyubadubinStudios/NusantaraFishingMadness/releases) (preview) |
 | 🦸 [Si Jenggo](https://github.com/SyubadubinStudios/SiJenggo) | Beat 'em up 3D side-scrolling | [v0.1.2](https://github.com/SyubadubinStudios/SiJenggo/releases/latest) |
 | 🏡 [Our Happy Home](https://github.com/SyubadubinStudios/OurHappyHome) | Simulasi kehidupan keluarga | [v1.4.1](https://github.com/SyubadubinStudios/OurHappyHome/releases/latest) |
-| 🧟 [Bertahan!](https://github.com/SyubadubinStudios/bertahan) | Survival zombie third person | [v1.0.1](https://github.com/SyubadubinStudios/bertahan/releases/latest) |
+| 🧟 [Bertahan!](https://github.com/SyubadubinStudios/bertahan) | Survival zombie third person | [v1.1.0](https://github.com/SyubadubinStudios/bertahan/releases/latest) |
+
+---
+
+## 🦖 Rampage Nusantara
+
+> *Saat monster legenda Nusantara mengamuk, tidak ada gedung yang aman.*
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Rampage.Nusantara/main/docs/marketing/01_launch_banner_16x9.png" alt="Rampage Nusantara" width="640" />
+
+Game arcade 2D tentang monster raksasa yang mengamuk dan menghancurkan kota-kota besar Indonesia.
+
+- 👹 4 raksasa: Begu Ganjang, Gaban, Genderuwo, dan Komodo, masing-masing dengan jurus pamungkas
+- 🏙️ 6 kota: Jakarta, IKN Nusantara, Yogyakarta, Surabaya, Bandung, dan Bali, lengkap dengan Monas, Candi Prambanan, Gedung Sate, Jembatan Suramadu, dan GWK
+- 🛺 Jalanan yang hidup dengan tukang bakso, ojol, dan mahasiswa demo, plus angkot, bajaj, dan bus TransJakarta yang bisa dilempar
+- 🚁 Militer yang makin kuat dari Siaga 1 sampai 5, dan bos terakhir **Mech Garuda-X** di Bali
+- 🎮 4 mode, termasuk kampanye, survival, dan co-op 1–4 pemain
+- 🎶 Musik gamelan modern dan gondang Batak
 
 ---
 
@@ -344,6 +362,7 @@ Game **survival melawan zombie** dengan latar **perkampungan Indonesia** dan sud
 - 👹 8 bos dari cerita rakyat, termasuk Genderuwo, Kuntilanak, dan Dukun Zombi
 - 🧟 13 jenis zombie dan 6 musuh tambahan
 - 🐔 Kampung yang ramai dengan warga dan hewan
+- 📱 Tersedia juga untuk Android
 
 ---
 
