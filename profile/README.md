@@ -26,6 +26,7 @@ All our games are built with **.NET 10 (C#)** and run on **Windows, Linux and ma
 
 | Game | Genre | Latest release |
 |---|---|---|
+| 🎯 [Bang Codet: Operasi Nusantara](#-bang-codet-operasi-nusantara) | 2D run and gun | [v1.0.0](https://github.com/SyubadubinStudios/Operasi.Nusantara/releases/latest) |
 | 🦖 [Rampage Nusantara](#-rampage-nusantara) | 2D city-smashing arcade | [v1.0.0](https://github.com/SyubadubinStudios/Rampage.Nusantara/releases/latest) |
 | 🪓 [Garuda Kapak: Legenda Nusantara](#-garuda-kapak-legenda-nusantara) | 2.5D beat 'em up | [v1.0.2](https://github.com/SyubadubinStudios/Garuda.Kapak/releases/latest) |
 | 🌾 [Sim Ndeso](#-sim-ndeso) | Village-building simulation | [v1.2.1](https://github.com/SyubadubinStudios/Sim.Ndeso/releases/latest) |
@@ -44,6 +45,27 @@ All our games are built with **.NET 10 (C#)** and run on **Windows, Linux and ma
 | 🦸 [Si Jenggo](#-si-jenggo--preman-berhati-malaikat) | 3D side-scrolling beat 'em up | [v0.1.2](https://github.com/SyubadubinStudios/SiJenggo/releases/latest) |
 | 🏡 [Our Happy Home](#-our-happy-home) | Family life simulation | [v1.4.1](https://github.com/SyubadubinStudios/OurHappyHome/releases/latest) |
 | 🧟 [Bertahan!](#-bertahan) | Third-person zombie survival | [v1.1.0](https://github.com/SyubadubinStudios/bertahan/releases/latest) |
+
+---
+
+## 🎯 Bang Codet: Operasi Nusantara
+
+***"When the Night of Seven Gates tears open the Indonesian sky, Task Force Garuda Hitam strikes back."***
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Operasi.Nusantara/main/docs/marketing/01_launch_banner_16x9.png" alt="Bang Codet: Operasi Nusantara" width="640" />
+
+A 2D run-and-gun action game. Lead Task Force Garuda Hitam against city gangs, mutant wildlife, mythical creatures and combat robots across Indonesia.
+
+### Features
+
+- 🪖 5 operators: Letnan Arya, Sersan Bima, Kopral Jaka, Kapten Ratih and Mayor Wira, each with their own weapons and Garuda skills
+- 🗺️ 10 sectors, from Pasar Tanah Abang and Tanjung Priok to Bali and IKN
+- 👻 25 enemies and bosses: market thugs, giant crocodiles, genderuwo, pocong, a mecha tiger, and the secret bosses Nyi Roro Kidul, Garuda Kuno and Batara Kala
+- 🚁 6 vehicles: a trail bike, the Anoa armoured car, the Harimau tank, a helicopter, an assault boat and the Garuda jetpack
+- 🧪 Explosive 3 kg LPG gas canisters, villagers to rescue, and relics like the Keris Petir and Jamu Beras Kencur
+- 🎮 4 modes: Story, Survival, Boss Rush and 1–4 player co-op
+
+👉 [Repository](https://github.com/SyubadubinStudios/Operasi.Nusantara) · [Download](https://github.com/SyubadubinStudios/Operasi.Nusantara/releases/latest)
 
 ---
 

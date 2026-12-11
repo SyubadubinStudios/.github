@@ -26,6 +26,7 @@ Semua game kami dibuat dengan **.NET 10 (C#)** dan bisa dimainkan di **Windows, 
 
 | Game | Genre | Rilis terbaru |
 |---|---|---|
+| 🎯 [Bang Codet: Operasi Nusantara](https://github.com/SyubadubinStudios/Operasi.Nusantara) | Run and gun 2D | [v1.0.0](https://github.com/SyubadubinStudios/Operasi.Nusantara/releases/latest) |
 | 🦖 [Rampage Nusantara](https://github.com/SyubadubinStudios/Rampage.Nusantara) | Arcade penghancur kota 2D | [v1.0.0](https://github.com/SyubadubinStudios/Rampage.Nusantara/releases/latest) |
 | 🪓 [Garuda Kapak: Legenda Nusantara](https://github.com/SyubadubinStudios/Garuda.Kapak) | Beat 'em up 2.5D | [v1.0.2](https://github.com/SyubadubinStudios/Garuda.Kapak/releases/latest) |
 | 🌾 [Sim Ndeso](https://github.com/SyubadubinStudios/Sim.Ndeso) | Simulasi membangun desa | [v1.2.1](https://github.com/SyubadubinStudios/Sim.Ndeso/releases/latest) |
@@ -44,6 +45,23 @@ Semua game kami dibuat dengan **.NET 10 (C#)** dan bisa dimainkan di **Windows, 
 | 🦸 [Si Jenggo](https://github.com/SyubadubinStudios/SiJenggo) | Beat 'em up 3D side-scrolling | [v0.1.2](https://github.com/SyubadubinStudios/SiJenggo/releases/latest) |
 | 🏡 [Our Happy Home](https://github.com/SyubadubinStudios/OurHappyHome) | Simulasi kehidupan keluarga | [v1.4.1](https://github.com/SyubadubinStudios/OurHappyHome/releases/latest) |
 | 🧟 [Bertahan!](https://github.com/SyubadubinStudios/bertahan) | Survival zombie third person | [v1.1.0](https://github.com/SyubadubinStudios/bertahan/releases/latest) |
+
+---
+
+## 🎯 Bang Codet: Operasi Nusantara
+
+> *Saat Malam Tujuh Gerbang membelah langit Nusantara, Satgas Garuda Hitam maju terdepan.*
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Operasi.Nusantara/main/docs/marketing/01_launch_banner_16x9.png" alt="Bang Codet: Operasi Nusantara" width="640" />
+
+Game aksi run and gun 2D. Pimpin Satgas Garuda Hitam melawan penjahat kota, hewan mutan, makhluk gaib, dan robot tempur di seluruh Indonesia.
+
+- 🪖 5 anggota Satgas: Letnan Arya, Sersan Bima, Kopral Jaka, Kapten Ratih, dan Mayor Wira, masing-masing dengan senjata dan jurus Garuda sendiri
+- 🗺️ 10 sektor, dari Pasar Tanah Abang dan Tanjung Priok sampai Bali dan IKN
+- 👻 25 musuh dan bos: preman pasar, buaya raksasa, genderuwo, pocong, mecha harimau, sampai bos rahasia Nyi Roro Kidul, Garuda Kuno, dan Batara Kala
+- 🚁 6 kendaraan: motor trail, Panser Anoa, Tank Harimau, helikopter, perahu tempur, dan Jetpack Garuda
+- 🧪 Tabung gas melon yang bisa meledak, warga yang bisa diselamatkan, dan pusaka seperti Keris Petir dan Jamu Beras Kencur
+- 🎮 4 mode: Story, Survival, Boss Rush, dan co-op 1–4 pemain
 
 ---
 
