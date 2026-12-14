@@ -26,6 +26,7 @@ Semua game kami dibuat dengan **.NET 10 (C#)** dan bisa dimainkan di **Windows, 
 
 | Game | Genre | Rilis terbaru |
 |---|---|---|
+| 👊 [Tarung Derajat: Legenda Jagoan Nusantara](https://github.com/SyubadubinStudios/Tarung.Derajat) | Beat 'em up 2D | [v1.0.0](https://github.com/SyubadubinStudios/Tarung.Derajat/releases/latest) |
 | 🎯 [Bang Codet: Operasi Nusantara](https://github.com/SyubadubinStudios/Operasi.Nusantara) | Run and gun 2D | [v1.0.0](https://github.com/SyubadubinStudios/Operasi.Nusantara/releases/latest) |
 | 🦖 [Rampage Nusantara](https://github.com/SyubadubinStudios/Rampage.Nusantara) | Arcade penghancur kota 2D | [v1.0.0](https://github.com/SyubadubinStudios/Rampage.Nusantara/releases/latest) |
 | 🪓 [Garuda Kapak: Legenda Nusantara](https://github.com/SyubadubinStudios/Garuda.Kapak) | Beat 'em up 2.5D | [v1.0.2](https://github.com/SyubadubinStudios/Garuda.Kapak/releases/latest) |
@@ -39,12 +40,29 @@ Semua game kami dibuat dengan **.NET 10 (C#)** dan bisa dimainkan di **Windows, 
 | 🌊 [Petualang Air](https://github.com/SyubadubinStudios/Petualang.Air) | Eksplorasi perairan Nusantara | [v1.2.0](https://github.com/SyubadubinStudios/Petualang.Air/releases/latest) |
 | 🚗 [Barudak Bogor](https://github.com/SyubadubinStudios/Barudak.Bogor) | Open world di Kota Bogor | [v0.5.1](https://github.com/SyubadubinStudios/Barudak.Bogor/releases/latest) |
 | 🥊 [Djancoeg Tournament](https://github.com/SyubadubinStudios/DjancoegTournament) | Arena tembak-tembakan multiplayer | [v2.3.0](https://github.com/SyubadubinStudios/DjancoegTournament/releases/latest) |
-| 🍳 [Happy Cooking](https://github.com/SyubadubinStudios/HappyCooking) | Petualangan memasak 3D untuk anak | [v1.0.0](https://github.com/SyubadubinStudios/HappyCooking/releases/latest) |
+| 🍳 [Happy Cooking](https://github.com/SyubadubinStudios/HappyCooking) | Petualangan memasak 3D untuk anak | [v1.0.1](https://github.com/SyubadubinStudios/HappyCooking/releases/latest) |
 | 🥋 [Tarkam Arena](https://github.com/SyubadubinStudios/TarkamArena) | Game pertarungan 3D | [v0.2.3](https://github.com/SyubadubinStudios/TarkamArena/releases/latest) |
 | 🎣 [Nusantara Fishing Madness](https://github.com/SyubadubinStudios/NusantaraFishingMadness) | Petualangan memancing 3D | [v0.3.0-preview.3](https://github.com/SyubadubinStudios/NusantaraFishingMadness/releases) (preview) |
 | 🦸 [Si Jenggo](https://github.com/SyubadubinStudios/SiJenggo) | Beat 'em up 3D side-scrolling | [v0.1.2](https://github.com/SyubadubinStudios/SiJenggo/releases/latest) |
 | 🏡 [Our Happy Home](https://github.com/SyubadubinStudios/OurHappyHome) | Simulasi kehidupan keluarga | [v1.4.1](https://github.com/SyubadubinStudios/OurHappyHome/releases/latest) |
 | 🧟 [Bertahan!](https://github.com/SyubadubinStudios/bertahan) | Survival zombie third person | [v1.1.0](https://github.com/SyubadubinStudios/bertahan/releases/latest) |
+
+---
+
+## 👊 Tarung Derajat: Legenda Jagoan Nusantara
+
+> *Satu Nusantara, Seribu Jagoan, Sejuta Jurus!*
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Tarung.Derajat/main/docs/screenshots/07_ui_title_screen.png" alt="Tarung Derajat: Legenda Jagoan Nusantara" width="640" />
+
+Game beat 'em up 2D pixel-art dengan bumbu petualangan dan RPG. Saat *Geger Jagat* melanda, empat jagoan kampung turun ke jalan melawan *Lingkar Hitam Nusantara*.
+
+- 🥋 4 jagoan utama: Bang Jali, Mbak Sekar, Ujang, dan Mbah Kromo, plus 6 karakter rahasia
+- 💥 Combo, air combo, bantingan, Wayang Perfect Parry, Mode Nekat, dan Jurus Sabar untuk menenangkan warga tanpa kekerasan
+- 🗺️ 12 wilayah, dari Jakarta dan Hujan Bandung sampai IKN, Papua, dan duel 4 fase melawan Sang Mahajago
+- 🍜 Warung dengan 12 kuliner Nusantara, skill tree 5 cabang, kostum, side quest, dan ensiklopedia budaya
+- 🎶 Musik gamelan-synthwave yang berubah saat bos masuk fase 2
+- 🎮 9 mode, termasuk co-op 2 pemain, Boss Rush, Survival, dan Kampung Defense, dengan 4 ending bercabang
 
 ---
 

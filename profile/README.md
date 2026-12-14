@@ -26,6 +26,7 @@ All our games are built with **.NET 10 (C#)** and run on **Windows, Linux and ma
 
 | Game | Genre | Latest release |
 |---|---|---|
+| 👊 [Tarung Derajat: Legenda Jagoan Nusantara](#-tarung-derajat-legenda-jagoan-nusantara) | 2D beat 'em up | [v1.0.0](https://github.com/SyubadubinStudios/Tarung.Derajat/releases/latest) |
 | 🎯 [Bang Codet: Operasi Nusantara](#-bang-codet-operasi-nusantara) | 2D run and gun | [v1.0.0](https://github.com/SyubadubinStudios/Operasi.Nusantara/releases/latest) |
 | 🦖 [Rampage Nusantara](#-rampage-nusantara) | 2D city-smashing arcade | [v1.0.0](https://github.com/SyubadubinStudios/Rampage.Nusantara/releases/latest) |
 | 🪓 [Garuda Kapak: Legenda Nusantara](#-garuda-kapak-legenda-nusantara) | 2.5D beat 'em up | [v1.0.2](https://github.com/SyubadubinStudios/Garuda.Kapak/releases/latest) |
@@ -39,12 +40,33 @@ All our games are built with **.NET 10 (C#)** and run on **Windows, Linux and ma
 | 🌊 [Petualang Air](#-petualang-air) | Indonesian waterway exploration | [v1.2.0](https://github.com/SyubadubinStudios/Petualang.Air/releases/latest) |
 | 🚗 [Barudak Bogor](#-barudak-bogor) | Open-world game in Bogor City | [v0.5.1](https://github.com/SyubadubinStudios/Barudak.Bogor/releases/latest) |
 | 🥊 [Djancoeg Tournament](#-djancoeg-tournament) | Multiplayer arena shooter (FPS/TPS) | [v2.3.0](https://github.com/SyubadubinStudios/DjancoegTournament/releases/latest) |
-| 🍳 [Happy Cooking](#-happy-cooking) | 3D cooking adventure for kids | [v1.0.0](https://github.com/SyubadubinStudios/HappyCooking/releases/latest) |
+| 🍳 [Happy Cooking](#-happy-cooking) | 3D cooking adventure for kids | [v1.0.1](https://github.com/SyubadubinStudios/HappyCooking/releases/latest) |
 | 🥋 [Tarkam Arena](#-tarkam-arena) | 3D fighting game | [v0.2.3](https://github.com/SyubadubinStudios/TarkamArena/releases/latest) |
 | 🎣 [Nusantara Fishing Madness](#-nusantara-fishing-madness) | 3D fishing adventure | [v0.3.0-preview.3](https://github.com/SyubadubinStudios/NusantaraFishingMadness/releases) (preview) |
 | 🦸 [Si Jenggo](#-si-jenggo--preman-berhati-malaikat) | 3D side-scrolling beat 'em up | [v0.1.2](https://github.com/SyubadubinStudios/SiJenggo/releases/latest) |
 | 🏡 [Our Happy Home](#-our-happy-home) | Family life simulation | [v1.4.1](https://github.com/SyubadubinStudios/OurHappyHome/releases/latest) |
 | 🧟 [Bertahan!](#-bertahan) | Third-person zombie survival | [v1.1.0](https://github.com/SyubadubinStudios/bertahan/releases/latest) |
+
+---
+
+## 👊 Tarung Derajat: Legenda Jagoan Nusantara
+
+***"One Archipelago, A Thousand Champions, A Million Techniques!"***
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Tarung.Derajat/main/docs/screenshots/07_ui_title_screen.png" alt="Tarung Derajat: Legenda Jagoan Nusantara" width="640" />
+
+A 2D pixel-art beat 'em up with adventure and RPG elements. When the *Geger Jagat* crisis strikes, four neighbourhood champions take to the streets against the *Lingkar Hitam Nusantara*.
+
+### Features
+
+- 🥋 4 heroes: Bang Jali, Mbak Sekar, Ujang and Mbah Kromo, plus 6 secret characters to unlock
+- 💥 Chain combos, air juggles, throws, the Wayang Perfect Parry, Mode Nekat comebacks and Jurus Sabar to calm people down without fighting
+- 🗺️ 12 chapters, from Jakarta and rainy Bandung to IKN, Papua and a 4-phase final duel against Sang Mahajago
+- 🍜 A warung hub with 12 Indonesian dishes as buffs, a 5-branch skill tree, costumes, side quests and a culture encyclopedia
+- 🎶 Adaptive gamelan-synthwave music that shifts when a boss enters phase 2
+- 🎮 9 modes, including 2-player co-op, Boss Rush, Survival and Kampung Defense, with 4 branching endings
+
+👉 [Repository](https://github.com/SyubadubinStudios/Tarung.Derajat) · [Download](https://github.com/SyubadubinStudios/Tarung.Derajat/releases/latest)
 
 ---
 
