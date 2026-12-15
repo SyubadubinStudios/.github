@@ -26,6 +26,8 @@ All our games are built with **.NET 10 (C#)** and run on **Windows, Linux and ma
 
 | Game | Genre | Latest release |
 |---|---|---|
+| 🎨 [Kreasiku: Dunia Imajinasi Anak Nusantara](#-kreasiku-dunia-imajinasi-anak-nusantara) | Creative sandbox for kids | [v1.0.1](https://github.com/SyubadubinStudios/Kreasiku/releases/latest) |
+| 💄 [Indonesian Beauty](#-indonesian-beauty) | Fashion and make-up game for kids | [v1.0.0](https://github.com/SyubadubinStudios/Indonesia.Beauty/releases/latest) |
 | 👊 [Tarung Derajat: Legenda Jagoan Nusantara](#-tarung-derajat-legenda-jagoan-nusantara) | 2D beat 'em up | [v1.0.0](https://github.com/SyubadubinStudios/Tarung.Derajat/releases/latest) |
 | 🎯 [Bang Codet: Operasi Nusantara](#-bang-codet-operasi-nusantara) | 2D run and gun | [v1.0.0](https://github.com/SyubadubinStudios/Operasi.Nusantara/releases/latest) |
 | 🦖 [Rampage Nusantara](#-rampage-nusantara) | 2D city-smashing arcade | [v1.0.0](https://github.com/SyubadubinStudios/Rampage.Nusantara/releases/latest) |
@@ -46,6 +48,50 @@ All our games are built with **.NET 10 (C#)** and run on **Windows, Linux and ma
 | 🦸 [Si Jenggo](#-si-jenggo--preman-berhati-malaikat) | 3D side-scrolling beat 'em up | [v0.1.2](https://github.com/SyubadubinStudios/SiJenggo/releases/latest) |
 | 🏡 [Our Happy Home](#-our-happy-home) | Family life simulation | [v1.4.1](https://github.com/SyubadubinStudios/OurHappyHome/releases/latest) |
 | 🧟 [Bertahan!](#-bertahan) | Third-person zombie survival | [v1.1.0](https://github.com/SyubadubinStudios/bertahan/releases/latest) |
+
+---
+
+## 🎨 Kreasiku: Dunia Imajinasi Anak Nusantara
+
+***"Limitless Imagination, Colorful Creations!"***
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Kreasiku/main/docs/screenshots/02-kampung-pelangi.png" alt="Kreasiku: Dunia Imajinasi Anak Nusantara" width="640" />
+
+A creative sandbox for children aged 4–12. Explore Kampung Pelangi (Rainbow Village) and freely draw, colour, craft and play traditional games, with no levels to lose.
+
+### Features
+
+- 🏘️ 15 studios, all unlocked, with 5 companion mascots: Kiki, Bimo, Naya, Lala and Jaka
+- 🖌️ Painting, colouring, origami, recycling crafts, batik, clay and sandcastles
+- 🔁 Creations carry across studios: wear your batik in the doll salon, hang it in your dream house or fly it on a kite
+- 🎵 Play angklung, gamelan, kolintang, suling, kendang and rebana, with an 8-step sequencer
+- 🪀 Traditional games like congklak
+- 🛡️ Kid-safe and offline: no ads, no tracking, and a parent gate
+- 📱 Windows, Linux, macOS and Android
+
+👉 [Repository](https://github.com/SyubadubinStudios/Kreasiku) · [Download](https://github.com/SyubadubinStudios/Kreasiku/releases/latest)
+
+---
+
+## 💄 Indonesian Beauty
+
+***"Dress Your Dreams, Shine Your Style!"***
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Indonesia.Beauty/main/docs/screenshots/01-home-hub-en.png" alt="Indonesian Beauty" width="640" />
+
+A fashion, make-up and batik design game for ages 6–15. Be a stylist, make-up artist, designer, boutique owner and magazine photographer, with styles from Aceh to Papua.
+
+### Features
+
+- 👗 12 models from across Indonesia and 8 skin tones, with kebaya, batik, songket, ulos, tenun ikat, baju bodo and hijab couture
+- 💋 An interactive make-up mirror where you brush directly onto the model's face
+- 🖌️ A batik canting lab: paint your own fabric and dress your model in it right away
+- 🗺️ A fashion journey through 19 provinces with culture stories and quizzes
+- 🏆 Runway contests judged on creativity, never on looks or skin tone
+- 🏪 A 10-chapter story, a 9-wing boutique, 3 mini-games including nail art, and a magazine photo studio
+- 📱 Windows, Linux, macOS and Android
+
+👉 [Repository](https://github.com/SyubadubinStudios/Indonesia.Beauty) · [Download](https://github.com/SyubadubinStudios/Indonesia.Beauty/releases/latest)
 
 ---
 

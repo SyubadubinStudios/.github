@@ -26,6 +26,8 @@ Semua game kami dibuat dengan **.NET 10 (C#)** dan bisa dimainkan di **Windows, 
 
 | Game | Genre | Rilis terbaru |
 |---|---|---|
+| 🎨 [Kreasiku: Dunia Imajinasi Anak Nusantara](https://github.com/SyubadubinStudios/Kreasiku) | Kreativitas anak | [v1.0.1](https://github.com/SyubadubinStudios/Kreasiku/releases/latest) |
+| 💄 [Indonesian Beauty](https://github.com/SyubadubinStudios/Indonesia.Beauty) | Fashion, make-up, dan dandan anak | [v1.0.0](https://github.com/SyubadubinStudios/Indonesia.Beauty/releases/latest) |
 | 👊 [Tarung Derajat: Legenda Jagoan Nusantara](https://github.com/SyubadubinStudios/Tarung.Derajat) | Beat 'em up 2D | [v1.0.0](https://github.com/SyubadubinStudios/Tarung.Derajat/releases/latest) |
 | 🎯 [Bang Codet: Operasi Nusantara](https://github.com/SyubadubinStudios/Operasi.Nusantara) | Run and gun 2D | [v1.0.0](https://github.com/SyubadubinStudios/Operasi.Nusantara/releases/latest) |
 | 🦖 [Rampage Nusantara](https://github.com/SyubadubinStudios/Rampage.Nusantara) | Arcade penghancur kota 2D | [v1.0.0](https://github.com/SyubadubinStudios/Rampage.Nusantara/releases/latest) |
@@ -46,6 +48,42 @@ Semua game kami dibuat dengan **.NET 10 (C#)** dan bisa dimainkan di **Windows, 
 | 🦸 [Si Jenggo](https://github.com/SyubadubinStudios/SiJenggo) | Beat 'em up 3D side-scrolling | [v0.1.2](https://github.com/SyubadubinStudios/SiJenggo/releases/latest) |
 | 🏡 [Our Happy Home](https://github.com/SyubadubinStudios/OurHappyHome) | Simulasi kehidupan keluarga | [v1.4.1](https://github.com/SyubadubinStudios/OurHappyHome/releases/latest) |
 | 🧟 [Bertahan!](https://github.com/SyubadubinStudios/bertahan) | Survival zombie third person | [v1.1.0](https://github.com/SyubadubinStudios/bertahan/releases/latest) |
+
+---
+
+## 🎨 Kreasiku: Dunia Imajinasi Anak Nusantara
+
+> *Imajinasi Tanpa Batas, Kreasi Penuh Warna!*
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Kreasiku/main/docs/screenshots/02-kampung-pelangi.png" alt="Kreasiku: Dunia Imajinasi Anak Nusantara" width="640" />
+
+Game kreativitas untuk anak usia 4–12 tahun. Jelajahi Kampung Pelangi dan bebas menggambar, mewarnai, membuat kerajinan, dan bermain permainan tradisional, tanpa kalah-menang.
+
+- 🏘️ 15 studio yang semuanya terbuka, ditemani 5 maskot: Kiki, Bimo, Naya, Lala, dan Jaka
+- 🖌️ Melukis, mewarnai, origami, daur ulang, membatik, membentuk tanah liat, dan membangun istana pasir
+- 🔁 Karya bisa dipakai di studio lain: batik buatanmu bisa dipakai boneka, digantung di rumah, atau jadi layang-layang
+- 🎵 Main angklung, gamelan, kolintang, suling, kendang, dan rebana, lengkap dengan sequencer 8 langkah
+- 🪀 Permainan tradisional seperti congklak
+- 🛡️ Aman untuk anak dan bisa dimainkan offline: tanpa iklan, tanpa pelacakan, dengan Parent Gate
+- 📱 Tersedia juga untuk Android
+
+---
+
+## 💄 Indonesian Beauty
+
+> *Cantik dengan Gayamu, Bersinar dengan Kreativitasmu!*
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Indonesia.Beauty/main/docs/screenshots/01-home-hub-id.png" alt="Indonesian Beauty" width="640" />
+
+Game fashion, make-up, dan desain batik untuk anak usia 6–15 tahun. Jadi penata gaya, perias, desainer, pemilik butik, dan fotografer majalah, dengan busana dari Aceh sampai Papua.
+
+- 👗 12 model dari berbagai daerah dan 8 warna kulit, dengan kebaya, batik, songket, ulos, tenun ikat, baju bodo, dan hijab
+- 💋 Cermin rias interaktif: sapukan kuas langsung ke wajah model
+- 🖌️ Lab batik canting: lukis kainmu sendiri lalu langsung pakaikan ke model
+- 🗺️ Perjalanan fashion ke 19 provinsi dengan cerita budaya dan kuis
+- 🏆 Lomba runway yang menilai kreativitas, bukan penampilan fisik atau warna kulit
+- 🏪 Mode cerita 10 bab, butik 9 sayap, 3 mini-game termasuk nail art, dan studio foto majalah
+- 📱 Tersedia juga untuk Android
 
 ---
 
