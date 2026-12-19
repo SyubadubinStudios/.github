@@ -26,6 +26,7 @@ All our games are built with **.NET 10 (C#)** and run on **Windows, Linux and ma
 
 | Game | Genre | Latest release |
 |---|---|---|
+| 🛺 [Akamsi: Anak Kampung Sini](#-akamsi-anak-kampung-sini) | 3D game creation platform | [v0.2.1](https://github.com/SyubadubinStudios/Akamsi/releases/latest) |
 | 🎨 [Kreasiku: Dunia Imajinasi Anak Nusantara](#-kreasiku-dunia-imajinasi-anak-nusantara) | Creative sandbox for kids | [v1.0.1](https://github.com/SyubadubinStudios/Kreasiku/releases/latest) |
 | 💄 [Indonesian Beauty](#-indonesian-beauty) | Fashion and make-up game for kids | [v1.0.0](https://github.com/SyubadubinStudios/Indonesia.Beauty/releases/latest) |
 | 👊 [Tarung Derajat: Legenda Jagoan Nusantara](#-tarung-derajat-legenda-jagoan-nusantara) | 2D beat 'em up | [v1.0.0](https://github.com/SyubadubinStudios/Tarung.Derajat/releases/latest) |
@@ -48,6 +49,28 @@ All our games are built with **.NET 10 (C#)** and run on **Windows, Linux and ma
 | 🦸 [Si Jenggo](#-si-jenggo--preman-berhati-malaikat) | 3D side-scrolling beat 'em up | [v0.1.2](https://github.com/SyubadubinStudios/SiJenggo/releases/latest) |
 | 🏡 [Our Happy Home](#-our-happy-home) | Family life simulation | [v1.4.1](https://github.com/SyubadubinStudios/OurHappyHome/releases/latest) |
 | 🧟 [Bertahan!](#-bertahan) | Third-person zombie survival | [v1.1.0](https://github.com/SyubadubinStudios/bertahan/releases/latest) |
+
+---
+
+## 🛺 Akamsi: Anak Kampung Sini
+
+***"A 3D game platform full of Indonesian characters, humor, culture, legends and myths."***
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Akamsi/main/docs/screenshots/01-launcher.png" alt="Akamsi" width="640" />
+
+Play nine built-in games offline with AI friends and NPCs, or online on a dedicated server, then build your own worlds in Akamsi Studio. Game designer: Raihanna Feyza Jasmine.
+
+### Features
+
+- 🎮 9 built-in games: Kampung Chaos, Malam Jumat, Manasik Haji & Umrah, Legenda Nusantara, Angkot Racing, Warung Tycoon, Pendekar Jalanan, Penjaga Rimba and Kerajaan Langit
+- 🤖 Play offline with an AI team you can command (follow, wait, help, search, retreat); AI players are always labeled "AI"
+- 🛠️ Akamsi Studio: build worlds, write sandboxed C# scripts, playtest and publish them for moderation
+- 💬 Build with Prompt: create worlds with AI help, including image and document attachments
+- 👻 Pocong, kuntilanak, Buto Ijo, angkots, bakso stalls and kerja bakti
+- 🛡️ Child-safe by default, with no pay-to-win and no paid gacha
+- 💻 Windows, Linux and macOS
+
+👉 [Repository](https://github.com/SyubadubinStudios/Akamsi) · [Download](https://github.com/SyubadubinStudios/Akamsi/releases/latest)
 
 ---
 

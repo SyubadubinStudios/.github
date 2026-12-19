@@ -26,6 +26,7 @@ Semua game kami dibuat dengan **.NET 10 (C#)** dan bisa dimainkan di **Windows, 
 
 | Game | Genre | Rilis terbaru |
 |---|---|---|
+| 🛺 [Akamsi: Anak Kampung Sini](https://github.com/SyubadubinStudios/Akamsi) | Platform pembuatan game 3D | [v0.2.1](https://github.com/SyubadubinStudios/Akamsi/releases/latest) |
 | 🎨 [Kreasiku: Dunia Imajinasi Anak Nusantara](https://github.com/SyubadubinStudios/Kreasiku) | Kreativitas anak | [v1.0.1](https://github.com/SyubadubinStudios/Kreasiku/releases/latest) |
 | 💄 [Indonesian Beauty](https://github.com/SyubadubinStudios/Indonesia.Beauty) | Fashion, make-up, dan dandan anak | [v1.0.0](https://github.com/SyubadubinStudios/Indonesia.Beauty/releases/latest) |
 | 👊 [Tarung Derajat: Legenda Jagoan Nusantara](https://github.com/SyubadubinStudios/Tarung.Derajat) | Beat 'em up 2D | [v1.0.0](https://github.com/SyubadubinStudios/Tarung.Derajat/releases/latest) |
@@ -48,6 +49,23 @@ Semua game kami dibuat dengan **.NET 10 (C#)** dan bisa dimainkan di **Windows, 
 | 🦸 [Si Jenggo](https://github.com/SyubadubinStudios/SiJenggo) | Beat 'em up 3D side-scrolling | [v0.1.2](https://github.com/SyubadubinStudios/SiJenggo/releases/latest) |
 | 🏡 [Our Happy Home](https://github.com/SyubadubinStudios/OurHappyHome) | Simulasi kehidupan keluarga | [v1.4.1](https://github.com/SyubadubinStudios/OurHappyHome/releases/latest) |
 | 🧟 [Bertahan!](https://github.com/SyubadubinStudios/bertahan) | Survival zombie third person | [v1.1.0](https://github.com/SyubadubinStudios/bertahan/releases/latest) |
+
+---
+
+## 🛺 Akamsi: Anak Kampung Sini
+
+> *Platform game 3D penuh karakter, humor, budaya, legenda, dan mitologi Indonesia.*
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Akamsi/main/docs/screenshots/01-launcher.png" alt="Akamsi" width="640" />
+
+Mainkan sembilan game bawaan secara offline bersama teman AI dan NPC, atau online di server khusus, lalu bangun dunia sendiri di Akamsi Studio. Game designer: Raihanna Feyza Jasmine.
+
+- 🎮 9 game bawaan: Kampung Chaos, Malam Jumat, Manasik Haji & Umrah, Legenda Nusantara, Angkot Racing, Warung Tycoon, Pendekar Jalanan, Penjaga Rimba, dan Kerajaan Langit
+- 🤖 Main offline dengan teman AI yang bisa diberi perintah (ikuti, tunggu, bantu, cari, mundur); pemain AI selalu berlabel "AI"
+- 🛠️ Akamsi Studio: bangun dunia, tulis skrip C# yang aman, coba langsung, dan terbitkan untuk dimoderasi
+- 💬 Bangun dengan Prompt: buat dunia dengan bantuan AI, bisa dengan lampiran gambar dan dokumen
+- 👻 Pocong, kuntilanak, Buto Ijo, angkot, warung bakso, dan kerja bakti
+- 🛡️ Ramah anak, tanpa pay-to-win dan tanpa gacha berbayar
 
 ---
 
