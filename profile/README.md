@@ -26,7 +26,8 @@ All our games are built with **.NET 10 (C#)** and run on **Windows, Linux and ma
 
 | Game | Genre | Latest release |
 |---|---|---|
-| 🛺 [Akamsi: Anak Kampung Sini](#-akamsi-anak-kampung-sini) | 3D game creation platform | [v0.2.1](https://github.com/SyubadubinStudios/Akamsi/releases/latest) |
+| 🏄 [Indo Wild Water](#-indo-wild-water) | 3D surfing, rafting and kayaking | [v0.1.0](https://github.com/SyubadubinStudios/Indo.Wild.Water/releases/latest) |
+| 🛺 [Akamsi: Anak Kampung Sini](#-akamsi-anak-kampung-sini) | 3D game creation platform | [v0.3.0](https://github.com/SyubadubinStudios/Akamsi/releases/latest) |
 | 🎨 [Kreasiku: Dunia Imajinasi Anak Nusantara](#-kreasiku-dunia-imajinasi-anak-nusantara) | Creative sandbox for kids | [v1.0.1](https://github.com/SyubadubinStudios/Kreasiku/releases/latest) |
 | 💄 [Indonesian Beauty](#-indonesian-beauty) | Fashion and make-up game for kids | [v1.0.0](https://github.com/SyubadubinStudios/Indonesia.Beauty/releases/latest) |
 | 👊 [Tarung Derajat: Legenda Jagoan Nusantara](#-tarung-derajat-legenda-jagoan-nusantara) | 2D beat 'em up | [v1.0.0](https://github.com/SyubadubinStudios/Tarung.Derajat/releases/latest) |
@@ -52,6 +53,28 @@ All our games are built with **.NET 10 (C#)** and run on **Windows, Linux and ma
 
 ---
 
+## 🏄 Indo Wild Water
+
+***"Ride the waves. Read the river. Come home with a story."***
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Indo.Wild.Water/main/docs/marketing/banner.jpg" alt="Indo Wild Water" width="640" />
+
+A 3D surfing, rafting and kayaking game across Indonesia: the barrels of Uluwatu, the rapids of the Asahan, crocodile water on the Mamberamo and a kayak race down a Jakarta canal. Made by Ariana Mischa Fadhila and Raihanna Feyza Jasmine.
+
+### Features
+
+- 🌊 19 arenas: 6 surf breaks, 6 rivers and swamps, 5 city waters and 2 lakes
+- 🏁 13 modes, including free surf, championship, trick battle, races, rescue, river clean-up, expedition, flood rush and tsunami evacuation
+- 🛶 17 craft, from shortboard and raft to traditional canoe and inner tube, with Arcade and Simulation handling
+- 🐊 Sharks, manta rays, dolphins, turtles, crocodiles, orangutans and hornbills around the water
+- 🧕 Male and female characters, equal in every stat, with batik megamendung sleeves and a sport hijab
+- 📸 A story, daily challenges, ghost runs, replays and a photo mode
+- 📱 Windows, Linux, macOS and Android, with keyboard, gamepad and touch
+
+👉 [Repository](https://github.com/SyubadubinStudios/Indo.Wild.Water) · [Download](https://github.com/SyubadubinStudios/Indo.Wild.Water/releases/latest)
+
+---
+
 ## 🛺 Akamsi: Anak Kampung Sini
 
 ***"A 3D game platform full of Indonesian characters, humor, culture, legends and myths."***
@@ -66,7 +89,7 @@ Play nine built-in games offline with AI friends and NPCs, or online on a dedica
 - 🤖 Play offline with an AI team you can command (follow, wait, help, search, retreat); AI players are always labeled "AI"
 - 🛠️ Akamsi Studio: build worlds, write sandboxed C# scripts, playtest and publish them for moderation
 - 💬 Build with Prompt: create worlds with AI help, including image and document attachments
-- 👻 Pocong, kuntilanak, Buto Ijo, angkots, bakso stalls and kerja bakti
+- 👻 19 animated 3D characters and NPCs, from Pak RT and the bakso seller to a pocong, a kuntilanak and Buto Ijo
 - 🛡️ Child-safe by default, with no pay-to-win and no paid gacha
 - 💻 Windows, Linux and macOS
 

@@ -26,7 +26,8 @@ Semua game kami dibuat dengan **.NET 10 (C#)** dan bisa dimainkan di **Windows, 
 
 | Game | Genre | Rilis terbaru |
 |---|---|---|
-| 🛺 [Akamsi: Anak Kampung Sini](https://github.com/SyubadubinStudios/Akamsi) | Platform pembuatan game 3D | [v0.2.1](https://github.com/SyubadubinStudios/Akamsi/releases/latest) |
+| 🏄 [Indo Wild Water](https://github.com/SyubadubinStudios/Indo.Wild.Water) | Selancar, arung jeram, dan kayak 3D | [v0.1.0](https://github.com/SyubadubinStudios/Indo.Wild.Water/releases/latest) |
+| 🛺 [Akamsi: Anak Kampung Sini](https://github.com/SyubadubinStudios/Akamsi) | Platform pembuatan game 3D | [v0.3.0](https://github.com/SyubadubinStudios/Akamsi/releases/latest) |
 | 🎨 [Kreasiku: Dunia Imajinasi Anak Nusantara](https://github.com/SyubadubinStudios/Kreasiku) | Kreativitas anak | [v1.0.1](https://github.com/SyubadubinStudios/Kreasiku/releases/latest) |
 | 💄 [Indonesian Beauty](https://github.com/SyubadubinStudios/Indonesia.Beauty) | Fashion, make-up, dan dandan anak | [v1.0.0](https://github.com/SyubadubinStudios/Indonesia.Beauty/releases/latest) |
 | 👊 [Tarung Derajat: Legenda Jagoan Nusantara](https://github.com/SyubadubinStudios/Tarung.Derajat) | Beat 'em up 2D | [v1.0.0](https://github.com/SyubadubinStudios/Tarung.Derajat/releases/latest) |
@@ -52,6 +53,24 @@ Semua game kami dibuat dengan **.NET 10 (C#)** dan bisa dimainkan di **Windows, 
 
 ---
 
+## 🏄 Indo Wild Water
+
+> *Taklukkan ombaknya. Baca arusnya. Pulang bawa cerita.*
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Indo.Wild.Water/main/docs/marketing/banner.jpg" alt="Indo Wild Water" width="640" />
+
+Game 3D selancar, arung jeram, dan kayak keliling Indonesia: barrel Uluwatu, jeram Asahan, perairan buaya di Mamberamo, sampai balap kayak di kanal Jakarta. Dibuat oleh Ariana Mischa Fadhila dan Raihanna Feyza Jasmine.
+
+- 🌊 19 arena: 6 spot selancar, 6 sungai dan rawa, 5 perairan kota, dan 2 danau
+- 🏁 13 mode: free surf, kejuaraan, trick battle, balapan, misi penyelamatan, bersih-bersih sungai, ekspedisi, banjir, dan evakuasi tsunami
+- 🛶 17 kendaraan air, dari papan selancar dan rakit sampai perahu tradisional dan ban dalam
+- 🐊 Hiu, pari manta, lumba-lumba, penyu, buaya, orangutan, dan julang di sekitar air
+- 🧕 Karakter laki-laki dan perempuan yang setara, dengan lengan batik megamendung dan hijab olahraga
+- 📸 Mode cerita, tantangan harian, ghost run, replay, dan mode foto
+- 📱 Tersedia juga untuk Android
+
+---
+
 ## 🛺 Akamsi: Anak Kampung Sini
 
 > *Platform game 3D penuh karakter, humor, budaya, legenda, dan mitologi Indonesia.*
@@ -64,7 +83,7 @@ Mainkan sembilan game bawaan secara offline bersama teman AI dan NPC, atau onlin
 - 🤖 Main offline dengan teman AI yang bisa diberi perintah (ikuti, tunggu, bantu, cari, mundur); pemain AI selalu berlabel "AI"
 - 🛠️ Akamsi Studio: bangun dunia, tulis skrip C# yang aman, coba langsung, dan terbitkan untuk dimoderasi
 - 💬 Bangun dengan Prompt: buat dunia dengan bantuan AI, bisa dengan lampiran gambar dan dokumen
-- 👻 Pocong, kuntilanak, Buto Ijo, angkot, warung bakso, dan kerja bakti
+- 👻 19 karakter dan NPC 3D beranimasi, dari Pak RT dan abang bakso sampai pocong, kuntilanak, dan Buto Ijo
 - 🛡️ Ramah anak, tanpa pay-to-win dan tanpa gacha berbayar
 
 ---
