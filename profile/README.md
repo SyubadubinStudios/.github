@@ -26,7 +26,7 @@ All our games are built with **.NET 10 (C#)** and run on **Windows, Linux and ma
 
 | Game | Genre | Latest release |
 |---|---|---|
-| 🥾 [Indo Wild Hike](#-indo-wild-hike) | 3D hiking, survival and mystery | [Coming soon](https://github.com/SyubadubinStudios/Indo.Wild.Hike/releases) |
+| 🥾 [Indo Wild Hike](#-indo-wild-hike) | 3D hiking, survival and mystery | [v0.1.0](https://github.com/SyubadubinStudios/Indo.Wild.Hike/releases/latest) |
 | 🏄 [Indo Wild Water](#-indo-wild-water) | 3D surfing, rafting and kayaking | [v0.1.0](https://github.com/SyubadubinStudios/Indo.Wild.Water/releases/latest) |
 | 🛺 [Akamsi: Anak Kampung Sini](#-akamsi-anak-kampung-sini) | 3D game creation platform | [v0.3.0](https://github.com/SyubadubinStudios/Akamsi/releases/latest) |
 | 🎨 [Kreasiku: Dunia Imajinasi Anak Nusantara](#-kreasiku-dunia-imajinasi-anak-nusantara) | Creative sandbox for kids | [v1.0.1](https://github.com/SyubadubinStudios/Kreasiku/releases/latest) |
@@ -71,9 +71,10 @@ A 3D hiking, survival and mystery game in the misty mountains of West Java. A wi
 - 😱 Choose your horror level: Off, Mild, Adventure or Hardcore, with the full mystery at every level
 - 🐒 No animal is a target: you hunt with a camera
 - 👥 Play alone offline, or hike together with 2–4 players
-- 🚧 Version 0.1 has the complete first region; the first release is coming soon
+- 🗺️ One 4 km² region with eight animals, seven side stories and three endings
+- 💻 Windows, Linux and macOS
 
-👉 [Repository](https://github.com/SyubadubinStudios/Indo.Wild.Hike) · [Releases](https://github.com/SyubadubinStudios/Indo.Wild.Hike/releases)
+👉 [Repository](https://github.com/SyubadubinStudios/Indo.Wild.Hike) · [Download](https://github.com/SyubadubinStudios/Indo.Wild.Hike/releases/latest)
 
 ---
 
