@@ -26,6 +26,7 @@ Semua game kami dibuat dengan **.NET 10 (C#)** dan bisa dimainkan di **Windows, 
 
 | Game | Genre | Rilis terbaru |
 |---|---|---|
+| 🥾 [Indo Wild Hike](https://github.com/SyubadubinStudios/Indo.Wild.Hike) | Mendaki, bertahan hidup, dan misteri 3D | [Segera hadir](https://github.com/SyubadubinStudios/Indo.Wild.Hike/releases) |
 | 🏄 [Indo Wild Water](https://github.com/SyubadubinStudios/Indo.Wild.Water) | Selancar, arung jeram, dan kayak 3D | [v0.1.0](https://github.com/SyubadubinStudios/Indo.Wild.Water/releases/latest) |
 | 🛺 [Akamsi: Anak Kampung Sini](https://github.com/SyubadubinStudios/Akamsi) | Platform pembuatan game 3D | [v0.3.0](https://github.com/SyubadubinStudios/Akamsi/releases/latest) |
 | 🎨 [Kreasiku: Dunia Imajinasi Anak Nusantara](https://github.com/SyubadubinStudios/Kreasiku) | Kreativitas anak | [v1.0.1](https://github.com/SyubadubinStudios/Kreasiku/releases/latest) |
@@ -50,6 +51,25 @@ Semua game kami dibuat dengan **.NET 10 (C#)** dan bisa dimainkan di **Windows, 
 | 🦸 [Si Jenggo](https://github.com/SyubadubinStudios/SiJenggo) | Beat 'em up 3D side-scrolling | [v0.1.2](https://github.com/SyubadubinStudios/SiJenggo/releases/latest) |
 | 🏡 [Our Happy Home](https://github.com/SyubadubinStudios/OurHappyHome) | Simulasi kehidupan keluarga | [v1.4.1](https://github.com/SyubadubinStudios/OurHappyHome/releases/latest) |
 | 🧟 [Bertahan!](https://github.com/SyubadubinStudios/bertahan) | Survival zombie third person | [v1.1.0](https://github.com/SyubadubinStudios/bertahan/releases/latest) |
+
+---
+
+## 🥾 Indo Wild Hike
+
+> *Ucapkan punten sebelum masuk, jangan bersiul setelah gelap, bawa pulang sampahmu.*
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Indo.Wild.Hike/main/docs/screenshots/echo.webp" alt="Indo Wild Hike" width="640" />
+
+Game 3D tentang mendaki, bertahan hidup, dan memecahkan misteri di pegunungan berkabut Jawa Barat. Seorang fotografer satwa hilang tiga hari di Lembah Kabut, dan kamu naik sebagai Arga, relawan SAR, atau Kirana, fotografer satwa. Dibuat oleh Ariana Mischa Fadhila dan Raihanna Feyza Jasmine.
+
+- 📷 Foto Gema: temukan tempat foto tahun 1979 diambil, bidik persis sama, dan jalur lama terbuka
+- 🙏 Pamali jadi aturan main: beri salam di tempat keramat, jaga suara di malam hari, jangan buang sampah
+- 🌫️ Kabut yang bisa menutup dalam hitungan detik, dan rekan yang mencari kayu dan menyalakan api unggun
+- 🍚 Sawah, hutan bambu, jembatan gantung, danau berkabut, nasi liwet di api unggun, dan matahari terbit di Puncak Sangkala
+- 😱 Tingkat seram bisa dipilih: Mati, Ringan, Petualangan, atau Penuh
+- 🐒 Tidak ada hewan yang diburu: kamu "berburu" dengan kamera
+- 👥 Main sendiri secara offline, atau mendaki bersama 2–4 pemain
+- 🚧 Versi 0.1 berisi wilayah pertama yang lengkap; rilisnya segera hadir
 
 ---
 

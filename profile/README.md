@@ -26,6 +26,7 @@ All our games are built with **.NET 10 (C#)** and run on **Windows, Linux and ma
 
 | Game | Genre | Latest release |
 |---|---|---|
+| 🥾 [Indo Wild Hike](#-indo-wild-hike) | 3D hiking, survival and mystery | [Coming soon](https://github.com/SyubadubinStudios/Indo.Wild.Hike/releases) |
 | 🏄 [Indo Wild Water](#-indo-wild-water) | 3D surfing, rafting and kayaking | [v0.1.0](https://github.com/SyubadubinStudios/Indo.Wild.Water/releases/latest) |
 | 🛺 [Akamsi: Anak Kampung Sini](#-akamsi-anak-kampung-sini) | 3D game creation platform | [v0.3.0](https://github.com/SyubadubinStudios/Akamsi/releases/latest) |
 | 🎨 [Kreasiku: Dunia Imajinasi Anak Nusantara](#-kreasiku-dunia-imajinasi-anak-nusantara) | Creative sandbox for kids | [v1.0.1](https://github.com/SyubadubinStudios/Kreasiku/releases/latest) |
@@ -50,6 +51,29 @@ All our games are built with **.NET 10 (C#)** and run on **Windows, Linux and ma
 | 🦸 [Si Jenggo](#-si-jenggo--preman-berhati-malaikat) | 3D side-scrolling beat 'em up | [v0.1.2](https://github.com/SyubadubinStudios/SiJenggo/releases/latest) |
 | 🏡 [Our Happy Home](#-our-happy-home) | Family life simulation | [v1.4.1](https://github.com/SyubadubinStudios/OurHappyHome/releases/latest) |
 | 🧟 [Bertahan!](#-bertahan) | Third-person zombie survival | [v1.1.0](https://github.com/SyubadubinStudios/bertahan/releases/latest) |
+
+---
+
+## 🥾 Indo Wild Hike
+
+***"Say punten before you enter, never whistle after dark, carry your litter home."***
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Indo.Wild.Hike/main/docs/screenshots/echo-en.webp" alt="Indo Wild Hike" width="640" />
+
+A 3D hiking, survival and mystery game in the misty mountains of West Java. A wildlife photographer has been missing for three days in the Valley of Mist, and you go up as Arga, a rescue volunteer, or Kirana, a wildlife photographer. Made by Ariana Mischa Fadhila and Raihanna Feyza Jasmine.
+
+### Features
+
+- 📷 Echo photographs: find where a 1979 photo was taken, frame it exactly, and a forgotten trail opens
+- 🙏 Pamali, local taboos, are game rules: greet sacred places, keep quiet at night, leave nothing behind
+- 🌫️ Fog that closes in within seconds, and a companion who gathers wood, lights the fire and senses danger
+- 🍚 Rice fields, bamboo forest, an old rope bridge, a fog lake, nasi liwet by the campfire and sunrise on Sangkala Summit
+- 😱 Choose your horror level: Off, Mild, Adventure or Hardcore, with the full mystery at every level
+- 🐒 No animal is a target: you hunt with a camera
+- 👥 Play alone offline, or hike together with 2–4 players
+- 🚧 Version 0.1 has the complete first region; the first release is coming soon
+
+👉 [Repository](https://github.com/SyubadubinStudios/Indo.Wild.Hike) · [Releases](https://github.com/SyubadubinStudios/Indo.Wild.Hike/releases)
 
 ---
 
