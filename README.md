@@ -26,6 +26,7 @@ Semua game kami dibuat dengan **.NET 10 (C#)** dan bisa dimainkan di **Windows, 
 
 | Game | Genre | Rilis terbaru |
 |---|---|---|
+| 🤠 [Koboi Jaksel](https://github.com/SyubadubinStudios/Koboi.Jaksel) | Tembak light gun 3D | [v1.0.0](https://github.com/SyubadubinStudios/Koboi.Jaksel/releases/latest) |
 | 🥾 [Indo Wild Hike](https://github.com/SyubadubinStudios/Indo.Wild.Hike) | Mendaki, bertahan hidup, dan misteri 3D | [v0.1.0](https://github.com/SyubadubinStudios/Indo.Wild.Hike/releases/latest) |
 | 🏄 [Indo Wild Water](https://github.com/SyubadubinStudios/Indo.Wild.Water) | Selancar, arung jeram, dan kayak 3D | [v0.1.0](https://github.com/SyubadubinStudios/Indo.Wild.Water/releases/latest) |
 | 🛺 [Akamsi: Anak Kampung Sini](https://github.com/SyubadubinStudios/Akamsi) | Platform pembuatan game 3D | [v0.3.0](https://github.com/SyubadubinStudios/Akamsi/releases/latest) |
@@ -54,11 +55,30 @@ Semua game kami dibuat dengan **.NET 10 (C#)** dan bisa dimainkan di **Windows, 
 
 ---
 
+## 🤠 Koboi Jaksel
+
+> *Di Indonesia yang macetnya punya raja dan minimarket angkernya tetap mencetak struk.*
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Koboi.Jaksel/main/docs/img/menu.jpg" alt="Koboi Jaksel" width="640" />
+
+Game tembak orang pertama gaya light gun, dengan aksi, komedi, horor, dan mitologi Nusantara dalam 30 level. Dibuat oleh Ariana Mischa Fadhila dan Raihanna Feyza Jasmine.
+
+- 🔫 Mode cerita 10 bab dan 30 level, dengan 30 bos tiga fase dan jurus pamungkas *Perfect Shot*
+- 🎡 Dari bos di Sudirman dan pasar malam berhantu sampai istana bayangan dan laut Bunaken
+- 🕹️ Arcade: score attack, boss rush, survival tanpa akhir, malam horor, kekacauan komedi, dan 24 tantangan bermedali
+- 👥 Main berdua di satu layar, atau 2–4 pemain online dengan kode ruangan
+- 🧾 4 karakter, 12 senjata, 7 jalur upgrade, album musuh, dan struk hasil permainan
+- 🛠️ Bengkel level: bikin level sendiri dan langsung mainkan
+- 🎯 Mode kabinet arcade, dan bisa dimainkan dengan light gun Sinden dan Gun4IR
+- 💻 Tersedia untuk Windows, Linux, dan macOS
+
+---
+
 ## 🥾 Indo Wild Hike
 
 > *Ucapkan punten sebelum masuk, jangan bersiul setelah gelap, bawa pulang sampahmu.*
 
-<img src="https://raw.githubusercontent.com/SyubadubinStudios/Indo.Wild.Hike/main/docs/screenshots/echo.webp" alt="Indo Wild Hike" width="640" />
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Indo.Wild.Hike/main/docs/screenshots/echo.png" alt="Indo Wild Hike" width="640" />
 
 Game 3D tentang mendaki, bertahan hidup, dan memecahkan misteri di pegunungan berkabut Jawa Barat. Seorang fotografer satwa hilang tiga hari di Lembah Kabut, dan kamu naik sebagai Arga, relawan SAR, atau Kirana, fotografer satwa. Dibuat oleh Ariana Mischa Fadhila dan Raihanna Feyza Jasmine.
 

@@ -26,6 +26,7 @@ All our games are built with **.NET 10 (C#)** and run on **Windows, Linux and ma
 
 | Game | Genre | Latest release |
 |---|---|---|
+| 🤠 [Koboi Jaksel](#-koboi-jaksel) | 3D light-gun shooter | [v1.0.0](https://github.com/SyubadubinStudios/Koboi.Jaksel/releases/latest) |
 | 🥾 [Indo Wild Hike](#-indo-wild-hike) | 3D hiking, survival and mystery | [v0.1.0](https://github.com/SyubadubinStudios/Indo.Wild.Hike/releases/latest) |
 | 🏄 [Indo Wild Water](#-indo-wild-water) | 3D surfing, rafting and kayaking | [v0.1.0](https://github.com/SyubadubinStudios/Indo.Wild.Water/releases/latest) |
 | 🛺 [Akamsi: Anak Kampung Sini](#-akamsi-anak-kampung-sini) | 3D game creation platform | [v0.3.0](https://github.com/SyubadubinStudios/Akamsi/releases/latest) |
@@ -54,11 +55,34 @@ All our games are built with **.NET 10 (C#)** and run on **Windows, Linux and ma
 
 ---
 
+## 🤠 Koboi Jaksel
+
+***"An Indonesia where traffic jams have kings and haunted minimarkets still print receipts."***
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Koboi.Jaksel/main/docs/img/menu.jpg" alt="Koboi Jaksel" width="640" />
+
+A first-person, on-rails light-gun shooter with action, comedy, horror and Indonesian mythology across 30 levels. Made by Ariana Mischa Fadhila and Raihanna Feyza Jasmine.
+
+### Features
+
+- 🔫 A 10-chapter story with 30 levels, 30 three-phase bosses and a *Perfect Shot* finisher, plus hidden souvenirs and secret routes
+- 🎡 From a boss fight on Sudirman and a haunted night fair to a shadow palace and the sea of Bunaken
+- 🕹️ Arcade modes: score attack, boss rush, endless survival, horror night, comedy chaos, a daily glitch run and 24 challenges with medals
+- 👥 Two players on one screen, or 2–4 online with a room code
+- 🧾 4 characters, 12 weapons, 7 upgrade tracks, an album of everything you've met and a results receipt
+- 🛠️ A level workshop: build a level in the game and play it right away
+- 🎯 A cabinet mode for arcades, with support for Sinden and Gun4IR light guns
+- 💻 Windows, Linux and macOS
+
+👉 [Repository](https://github.com/SyubadubinStudios/Koboi.Jaksel) · [Download](https://github.com/SyubadubinStudios/Koboi.Jaksel/releases/latest)
+
+---
+
 ## 🥾 Indo Wild Hike
 
 ***"Say punten before you enter, never whistle after dark, carry your litter home."***
 
-<img src="https://raw.githubusercontent.com/SyubadubinStudios/Indo.Wild.Hike/main/docs/screenshots/echo-en.webp" alt="Indo Wild Hike" width="640" />
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/Indo.Wild.Hike/main/docs/screenshots/echo-en.png" alt="Indo Wild Hike" width="640" />
 
 A 3D hiking, survival and mystery game in the misty mountains of West Java. A wildlife photographer has been missing for three days in the Valley of Mist, and you go up as Arga, a rescue volunteer, or Kirana, a wildlife photographer. Made by Ariana Mischa Fadhila and Raihanna Feyza Jasmine.
 
