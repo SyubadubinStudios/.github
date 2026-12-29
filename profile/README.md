@@ -6,9 +6,19 @@
 
 **Created with imagination, built for fun.**
 
+🌐 **[Explore the Interactive 3D Game Showcase →](https://syubadubinstudios.github.io/)**
+
 ---
 
-<img src="https://raw.githubusercontent.com/SyubadubinStudios/.github/main/donate-syubadubin.png" alt="Support Syubadubin Studios" />
+<p align="center">
+  <a href="https://www.paypal.com/ncp/payment/H6F2L8C8BJSYA">
+    <img src="https://raw.githubusercontent.com/SyubadubinStudios/.github/main/donate-syubadubin.png" alt="Support Syubadubin Studios — Scan QR or Donate via PayPal" width="460" />
+  </a>
+</p>
+
+<p align="center">
+  💖 <strong>Support our free &amp; open-source games:</strong> Scan the QR code above or <a href="https://www.paypal.com/ncp/payment/H6F2L8C8BJSYA"><strong>Donate via PayPal</strong></a>.
+</p>
 
 ## 👋 About Us
 
@@ -26,6 +36,7 @@ All our games are built with **.NET 10 (C#)** and run on **Windows, Linux and ma
 
 | Game | Genre | Latest release |
 |---|---|---|
+| 🛵 [Nge-Gembel](#-nge-gembel) | 3D Indonesian open-world adventure | [v1.1.0](https://github.com/SyubadubinStudios/NgeGembel/releases/latest) |
 | 🤠 [Koboi Jaksel](#-koboi-jaksel) | 3D light-gun shooter | [v1.0.0](https://github.com/SyubadubinStudios/Koboi.Jaksel/releases/latest) |
 | 🥾 [Indo Wild Hike](#-indo-wild-hike) | 3D hiking, survival and mystery | [v0.1.0](https://github.com/SyubadubinStudios/Indo.Wild.Hike/releases/latest) |
 | 🏄 [Indo Wild Water](#-indo-wild-water) | 3D surfing, rafting and kayaking | [v0.1.0](https://github.com/SyubadubinStudios/Indo.Wild.Water/releases/latest) |
@@ -52,6 +63,27 @@ All our games are built with **.NET 10 (C#)** and run on **Windows, Linux and ma
 | 🦸 [Si Jenggo](#-si-jenggo--preman-berhati-malaikat) | 3D side-scrolling beat 'em up | [v0.1.2](https://github.com/SyubadubinStudios/SiJenggo/releases/latest) |
 | 🏡 [Our Happy Home](#-our-happy-home) | Family life simulation | [v1.4.1](https://github.com/SyubadubinStudios/OurHappyHome/releases/latest) |
 | 🧟 [Bertahan!](#-bertahan) | Third-person zombie survival | [v1.1.0](https://github.com/SyubadubinStudios/bertahan/releases/latest) |
+
+---
+
+## 🛵 Nge-Gembel
+
+***"Life may be tough, but adventure must be grand!"***
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/NgeGembel/main/docs/marketing/banner-launch.png" alt="Nge-Gembel" width="640" />
+
+A 3D Indonesian open-world adventure across a continuous 300 × 300 m world of six connected districts, from Kampung Senggol and Ciliwung River to coastal piers, terraced rice fields and mountain campsites. Made by Ariana Mischa Fadhila and Raihanna Feyza Jasmine.
+
+### Features
+
+- 🧑 8 playable characters in Indonesian attire (Ujang, Siti, Pak Darto, Bu Yati, Bang Jali, Mpok Nani, Mbah Karto and Mak Ijah), plus 30 residents with daily schedules and memory
+- 🐱 Oyen the orange tabby cat who follows you around, plus a classic turquoise Vespa, Angkot minibuses, traditional Perahu Jukung boats and Warung Bu Yati's food cart
+- 🗺️ 6 connected districts: Kampung Senggol, Kali Ciliwung, Kampung Ndeso, Terminal Akhir Dunia, Kampung Nelayan and Lereng Gunung with the RT 03 race circuit
+- 📖 26 story missions leading to 6 different endings, plus Vespa racing, fishing and neighbourhood side activities
+- 🌧️ Realistic PBR 3D models, dynamic rain with reflective puddles, animated coastal water, starry kampung nights and 5 graphics presets
+- 📱 100% offline on Windows, Linux, macOS and Android
+
+👉 [Repository](https://github.com/SyubadubinStudios/NgeGembel) · [Download](https://github.com/SyubadubinStudios/NgeGembel/releases/latest)
 
 ---
 
@@ -627,6 +659,14 @@ We want to create games that:
 - Inspire creativity in young developers
 - Deliver memorable experiences for global players
 - Show that imagination has no age limit
+
+---
+
+# 💖 Support & Donate
+
+All our games are free and open source. If you enjoy playing our games and want to help us build more Indonesian-inspired indie adventures, you can support Syubadubin Studios via PayPal (click the link or scan the QR code above):
+
+👉 **[Donate via PayPal](https://www.paypal.com/ncp/payment/H6F2L8C8BJSYA)**
 
 ---
 

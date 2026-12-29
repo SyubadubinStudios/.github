@@ -8,7 +8,21 @@
 
 *Dibuat dengan imajinasi, dimainkan dengan seru.*
 
+🌐 **[Jelajahi Katalog Game 3D Interaktif →](https://syubadubinstudios.github.io/)**
+
 </div>
+
+---
+
+<p align="center">
+  <a href="https://www.paypal.com/ncp/payment/H6F2L8C8BJSYA">
+    <img src="https://raw.githubusercontent.com/SyubadubinStudios/.github/main/donate-syubadubin.png" alt="Dukung Syubadubin Studios — Scan QR atau Donasi via PayPal" width="460" />
+  </a>
+</p>
+
+<p align="center">
+  💖 <strong>Dukung pengembangan game gratis &amp; open source kami:</strong> Scan QR di atas atau <a href="https://www.paypal.com/ncp/payment/H6F2L8C8BJSYA"><strong>Donasi via PayPal</strong></a>.
+</p>
 
 ---
 
@@ -26,6 +40,7 @@ Semua game kami dibuat dengan **.NET 10 (C#)** dan bisa dimainkan di **Windows, 
 
 | Game | Genre | Rilis terbaru |
 |---|---|---|
+| 🛵 [Nge-Gembel](https://github.com/SyubadubinStudios/NgeGembel) | Petualangan open-world 3D Nusantara | [v1.1.0](https://github.com/SyubadubinStudios/NgeGembel/releases/latest) |
 | 🤠 [Koboi Jaksel](https://github.com/SyubadubinStudios/Koboi.Jaksel) | Tembak light gun 3D | [v1.0.0](https://github.com/SyubadubinStudios/Koboi.Jaksel/releases/latest) |
 | 🥾 [Indo Wild Hike](https://github.com/SyubadubinStudios/Indo.Wild.Hike) | Mendaki, bertahan hidup, dan misteri 3D | [v0.1.0](https://github.com/SyubadubinStudios/Indo.Wild.Hike/releases/latest) |
 | 🏄 [Indo Wild Water](https://github.com/SyubadubinStudios/Indo.Wild.Water) | Selancar, arung jeram, dan kayak 3D | [v0.1.0](https://github.com/SyubadubinStudios/Indo.Wild.Water/releases/latest) |
@@ -52,6 +67,23 @@ Semua game kami dibuat dengan **.NET 10 (C#)** dan bisa dimainkan di **Windows, 
 | 🦸 [Si Jenggo](https://github.com/SyubadubinStudios/SiJenggo) | Beat 'em up 3D side-scrolling | [v0.1.2](https://github.com/SyubadubinStudios/SiJenggo/releases/latest) |
 | 🏡 [Our Happy Home](https://github.com/SyubadubinStudios/OurHappyHome) | Simulasi kehidupan keluarga | [v1.4.1](https://github.com/SyubadubinStudios/OurHappyHome/releases/latest) |
 | 🧟 [Bertahan!](https://github.com/SyubadubinStudios/bertahan) | Survival zombie third person | [v1.1.0](https://github.com/SyubadubinStudios/bertahan/releases/latest) |
+
+---
+
+## 🛵 Nge-Gembel
+
+> *Hidup boleh susah, petualangan harus mewah!*
+
+<img src="https://raw.githubusercontent.com/SyubadubinStudios/NgeGembel/main/docs/marketing/banner-launch.png" alt="Nge-Gembel" width="640" />
+
+Game petualangan open-world 3D khas Indonesia seluas 300 × 300 meter melintasi enam kawasan terhubung, dari gang ramai Kampung Senggol dan Kali Ciliwung sampai dermaga nelayan, sawah terasering, dan perkemahan gunung. Dibuat oleh Ariana Mischa Fadhila dan Raihanna Feyza Jasmine.
+
+- 🧑 8 karakter playable berbusana Nusantara (Ujang, Siti, Pak Darto, Bu Yati, Bang Jali, Mpok Nani, Mbah Karto, dan Mak Ijah), plus 30 warga berjadwal harian yang mengingat percakapanmu
+- 🐱 Kucing Oyen si kucing oranye yang ikut bertualang, plus Vespa klasik, minibus Angkot, Perahu Jukung bercadik, dan gerobak Warung Bu Yati
+- 🗺️ 6 kawasan terhubung: Kampung Senggol, Kali Ciliwung, Kampung Ndeso, Terminal Akhir Dunia, Kampung Nelayan, dan Lereng Gunung lengkap dengan Sirkuit Balap RT 03
+- 📖 26 tahap cerita dengan 6 akhir berbeda, balap Vespa, memancing, dan aktivitas warga kampung
+- 🌧️ Model 3D PBR realistis buatan Blender, genangan hujan reflektif, shader air laut berombak, suasana malam hangat, dan 5 preset grafis
+- 📱 100% offline untuk Windows, Linux, macOS, dan Android
 
 ---
 
@@ -515,6 +547,14 @@ Game **survival melawan zombie** dengan latar **perkampungan Indonesia** dan sud
 - 🧟 13 jenis zombie dan 6 musuh tambahan
 - 🐔 Kampung yang ramai dengan warga dan hewan
 - 📱 Tersedia juga untuk Android
+
+---
+
+## 💖 Dukung & Donasi
+
+Semua game Syubadubin Studios tersedia **gratis dan open source**. Jika kamu menikmati game buatan kami dan ingin mendukung pengembangan game-game Nusantara berikutnya, kamu dapat berdonasi melalui PayPal dengan mengklik tautan berikut atau memindai kode QR di bagian atas:
+
+👉 **[Donasi via PayPal](https://www.paypal.com/ncp/payment/H6F2L8C8BJSYA)**
 
 ---
 
